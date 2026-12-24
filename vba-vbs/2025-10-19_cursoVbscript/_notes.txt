@@ -1,0 +1,144 @@
+# INSTR possui até 3 parâmetros:
+	Caracter inicial (Opcional). Ou seja, caso não tenha sido informado assume "1"
+	Texto original
+	Texto procurado
+
+# MID possui 3 parâmetros:
+	Texto original
+	Inicio do corte
+	Quantidade de caracteres
+
+# INPUT pode ter até 7 parâmetros
+	PROMPT -> Mensagem que aparece no centro da caixa de inserção
+	TITLE -> Mensagem que aparece na barra de titulo da caixa de inserção
+	DEFAULT -> Valor pré-definido da caixa de insserção 
+	X-POSITION -> Posição 'X' de coordenada carteziana em que a caixa de inserção aparecerá
+	Y-POSITION -> Posição 'Y' de coordenada carteziana em que a caixa de inserção aparecerá
+	HELPFILE -> Arquivo de ajuda
+	CONTEXT -> Contexto do arquivo de ajuda
+
+# WSCRIPT:
+	Você pode deixar explicito que rodará um programa de interface grafica; antes do programa digite:
+
+	WSCRIPT
+
+# CSCRIPT:
+	Para rodar um programa de linha de comando no proprio CDM/Prompt; antes do nome do programa digite:
+
+	CSCRIPT
+
+# NoLogo:
+	Para não exibir o cabeçalho do programa de console digite:
+
+	CSCRIPT nomeDoPrograma //NoLogo	
+
+# 'MSGBOX é composto de até 5 parâmetros:
+	PROMPT -> que é a mensagem que aparece no centro da caixa de texto
+	BUTTON -> que é composto de 4 grupos números
+	GRUPO 1 -> Configurações dos botões
+	GRUPO 2 -> Icones da caixa de texto
+	GRUPO 3 -> Botão padrão
+	GRUPO 4 -> Modal
+	TITLE -> que é aparece na barra de titulo da caixa de texto
+	HELPFILE -> que é o endereço do arquivo de ajuda da caixa de texto
+	CONTEXT -> que é o contexto do arquivo de ajuda
+
+Grupo 1
+	Cenário 1
+	Condições:
+	- Ser informado o valor 0
+	Resultado:
+	- A caixa de texto exibe o botão "OK"
+
+	Cenário 2
+	Condições:
+	- Ser informado o valor 1
+	Resultado:
+	- A caixa de texto exibe o botão "OK", "Cancelar"
+
+	Cenário 3
+	Condições:
+	- Ser informado o valor 2
+	Resultado:
+	- A caixa de texto exibe o botão "Abortar", "Repetir" e "Cancelar"
+
+	Cenário 4
+	Condições:
+	- Ser informado o valor 3
+	Resultado:
+	- A caixa de texto exibe o botão "Sim", "Não" e "Cancelar"
+
+	Cenário 5
+	Condições:
+	- Ser informado o valor 4
+	Resultado:
+	- A caixa de texto exibe o botão "Sim", "Não"
+
+	Cenário 6
+	Condições:
+	- Ser informado o valor 4
+	Resultado:
+	- A caixa de texto exibe o botão "Repetir", "Cancelar"
+
+Grupo 2
+	Cenário 1
+	Condições:
+	- Ser informado o valor 0
+	Resultado:
+	- A caixa de texto não exibirá icone
+
+	Cenário 1
+	Condições:
+	- Ser informado o valor 16
+	Resultado:
+	- A caixa de texto exibirá icone de erro
+
+	Cenário 1
+	Condições:
+	- Ser informado o valor 32
+	Resultado:
+	- A caixa de texto exibirá icone de questão
+
+	Cenário 1
+	Condições:
+	- Ser informado o valor 48
+	Resultado:
+	- A caixa de texto exibirá icone de exclamação
+
+	Cenário 1
+	Condições:
+	- Ser informado o valor 64
+	Resultado:
+	- A caixa de texto exibirá icone informativo
+
+Grupo 3
+	Cenário 1
+	Condições:
+	- Ser informado o valor 0
+	Resultado:
+	- O primeiro botão ficará focado
+
+	Cenário 2
+	Condições:
+	- Ser informado o valor 256
+	Resultado:
+	- O segundo botão ficará focado
+
+	Cenário 3
+	Condições:
+	- Ser informado o valor 512
+	Resultado:
+	- O terceiro botão ficará focado
+
+	Cenário 4
+	Condições:
+	- Ser informado o valor 768
+	Resultado:
+	- O quarto botão ficará focado
+
+Grupo 4
+	Cenário 0
+	Condições:
+	- Ser informado o valor 4096
+	Resultado:
+	- Modal Ativado

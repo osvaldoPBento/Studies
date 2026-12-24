@@ -1,0 +1,8 @@
+PLAYLIST: "https://www.youtube.com/playlist?list=PLcdI98Ttio1UABnlMvu2PkbEadqmWCDpR"
+
+AULAS:
+01. Controlando o Teclado via Script .vbs
+02. Controlando o Cd Rom via Script .vbs
+03. Executando Programas de Maneira Invisível (.vbs)
+04. Mensagens Repetitivas na tela (.vbs)
+05. Convertendo texto em áudio (.vbs)

@@ -1,0 +1,1 @@
+wscript.echo "Olá Mundo DOS"

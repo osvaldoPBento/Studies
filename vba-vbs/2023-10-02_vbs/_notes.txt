@@ -1,0 +1,37 @@
+playlist: "https://youtube.com/playlist?list=PLcdI98Ttio1XRcOnTmtlBqA4j6YsRfsqq"
+
+AULAS:
+
+01. Visual Basic Script Aula 00
+02. Visual Basic Script Aula 01
+03. Visual Basic Script Aula 02
+
+---------------------------------Aula 00---------------------------------
+------------------------------------------------------------------------
+
+			VISUAL BASIC É :
+
+Visual Basic é um complemento ao Batch Script.
+Uma linguagem que não fez muito sucesso.
+Uma linguagem que já vem no Sistema Operacional - WSH (Windows Script Host).
+
+
+			WSH Windows Script Host é :
+
+É um local no sistema operacional presente no sistema windows a partir do Windows 98.
+O WSH foi criado para suprir as limitações do Batch Script.
+O WSH permite duas possibilidades de script :
+	JScript
+	VBScript
+
+	CURIOSIDADE
+
+O famoso vírus de computador LOVELETTER foi criado usando VBScript.
+
+------------------------------observação---------------------------------
+MsgBox (CRIA UMA CAIXA DE MENSAGEM)
+Dim (VARIÁVEIS)
+' (MARCA LINHA DE COMENTÁRIO)
+Run (RODAR/INICIAR UM PROGRAMA)
+SendKeys (CONTROLA O TECLADO)
+-------------------------------------------------------------------------

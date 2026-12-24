@@ -1,0 +1,21 @@
+2020/08/09
+url : "https://youtube.com/watch?v=FW-UQcCheJI"
+
+	> Achar um site para buscar os dados "http://www.buscacep.correios.com.br/sistemas/buscacep/resultadoBuscaCepEndereco.cfm"
+	> Imitar no código VBA o que o navegador está fazendo
+	Em (Opera , Chrome, Edge)
+	> Crtl + Shift + C / NETWORK / NAME / HEADERS (visualizar o caminho de url)
+
+	Em (Microsoft Visual Basic for Aplications - Database4 - [Módulo2(Código)]) !!! PROVAVELMENTE ALGUMA IDE !!!
+	> "Microsoft XML v6.0" ou > "Microsoft WinHTTP Services, Verssion 5.1" (Bibliotecas)
+	(As duas bibliotecas possuem OBJECT do tipo REQUEST)
+
+	O código que se encontra mais abaixo foi salvo (no Video) como "BUSCA_ESTE_CEP_RAPIDO_AI_PRA_MIM" e foi acionado (no video) pelo ACCESS...
+
+(Parte confusa do video)
+ (	
+	... Access / formulario / modo design / construir evento / "CÓDIGO 0"
+	... Access / formulario / modo formulario ....
+ )
+
+(O código 'caller' aciona o código 'scrapper' de dentro do ACCESS)
