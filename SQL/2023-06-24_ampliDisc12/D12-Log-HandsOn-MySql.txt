@@ -1,0 +1,137 @@
+************************************************************************************************************
+C:\...\D12-U1-A2\03-criacaoBancoDados07.jpg
+codigo(s):
+------------------------------------------------------
+(Criação Banco Dados)
+	create database if not exists db_mundo
+(Definição Conjunto Caracteres)
+		default charset = utf8mb4
+(Definição Regras Comparação)
+    		default collate = utf8mb4_general_ci;
+------------------------------------------------------
+(Exibição Todos Banco Dados)
+	show databases;
+------------------------------------------------------
+(Alteração Definição Conjunto Caracteres)
+	alter database mundo charset = latin1;
+------------------------------------------------------
+(Exclusão Banco Dados)
+	drop database if exists db_mundo;
+------------------------------------------------------
+************************************************************************************************************
+https://www.youtube.com/watch?v=_NPU_o0n-fo&list=PLucm8g_ezqNrWAQH2B_0AnrFY5dJcgOLR&index=7
+codigo(s):
+------------------------------------------------------
+(Selecionar Um Banco Dados)
+	use db_mundo;
+------------------------------------------------------
+(Visualizar Banco Dados Em Manipulação)
+	select database();
+------------------------------------------------------
+(Exibir Tabelas Banco Dados Em Manipulação)
+	show tables;
+------------------------------------------------------
+(Criação De Tabela No Banco Dados Em Manipulação)
+	create table if not exists tb_continente (
+	cod_continente smallint auto_increment primary key,
+	nome_continente varchar(12) not null
+	);
+------------------------------------------------------
+************************************************************************************************************
+C:\...\D12-U1-A3\03-criacaoTabelas05.jpg ---------------------------CONFUSO
+codigo(s):
+------------------------------------------------------
+(Criação Tabela)
+	create table if not exists tb_continentes (
+		nome_continente char[m][not null|null] [default valor] [auto_increment] [primary key]
+);
+************************************************************************************************************
+https://www.youtube.com/watch?v=-jWUUGiKDeI&list=PLucm8g_ezqNrWAQH2B_0AnrFY5dJcgOLR
+codigo(s):
+------------------------------------------------------
+(Inserção Dados Em Tabela No Banco Dados Em Manipulação)
+	insert into tb_continentes (nome_continente) values ('Oceania');
+------------------------------------------------------
+(Exibição Dos Dados Na Tabela)
+	select * from tb_continente;
+------------------------------------------------------
+(Exibição Do Maior Codigo Da Coluna Na Tabela)
+	select max(cod_continente)
+	from tb_continente;
+------------------------------------------------------
+(Alteração Do AutoIncremento Da Tabela)
+	alter table tb_continente
+	auto_increment = 90;
+------------------------------------------------------
+************************************************************************************************************
+C:\...\D12-U1-A3/05-mySqlDadosEspaciais.pdf
+C:\...\D12-U1-A3/07-conclusao.pdf
+codigo(s):
+------------------------------------------------------
+(Criacao Tabela e Colunas) *coluna[continente] NÃO ESTA PREENCHIDA !!!!!
+** COM ALERTA NO "Action output":
+[0 row(s) affected, 1 warning(s): 1681 Integer display width is deprecated and will be removed in a future release.]!!!!!
+
+	CREATE TABLE IF NOT EXISTS pais (
+	id INT(11) NOT NULL AUTO_INCREMENT PRIMARY KEY,
+	nome VARCHAR(50) NOT NULL DEFAULT '',
+	continente ENUM('Ásia', 'Europa', 'América', 'África', 'Oceania', 'Antártida') NOT NULL DEFAULT 'América',
+	codigo CHAR(3) NOT NULL DEFAULT ''
+	);
+------------------------------------------------------
+(Criacao Tabela e Colunas)
+* COM ALERTA NO "Action output":
+[0 row(s) affected, 1 warning(s): 1681 Integer display width is deprecated and will be removed in a future release.]!!!!!
+
+	CREATE TABLE IF NOT EXISTS estado (
+	id INT(11) NOT NULL AUTO_INCREMENT PRIMARY KEY,
+	nome VARCHAR(50) NOT NULL DEFAULT '',
+	sigla CHAR(2) NOT NULL DEFAULT ''
+	);
+------------------------------------------------------
+(Criacao Tabela e Colunas)
+* COM ALERTA NO "Action output":
+[0 row(s) affected, 2 warning(s): 1681 Integer display width is deprecated and will be removed in a future release.
+1681 Integer display width is deprecated and will be removed in a future release.
+]
+	CREATE TABLE IF NOT EXISTS cidade (
+	id INT(11) NOT NULL AUTO_INCREMENT PRIMARY KEY,
+	nome VARCHAR(50) NOT NULL DEFAULT '',
+	populacao INT(11) NOT NULL DEFAULT '0'
+	);
+------------------------------------------------------
+(Criacao Tabela e Colunas)
+* COM ALERTA NO "Action output":
+[0 row(s) affected, 2 warning(s): 1681 Integer display width is deprecated and will be removed in a future release.
+1681 Integer display width is deprecated and will be removed in a future release.
+]
+	CREATE TABLE IF NOT EXISTS ponto_tur (
+	id INT(11) NOT NULL AUTO_INCREMENT PRIMARY KEY,
+	nome VARCHAR(50) NOT NULL DEFAULT '',
+	populacao INT(11) NOT NULL DEFAULT '0',
+	tipo ENUM('Atrativo', 'Serviço', 'Equipamento', 'Infraestrutura', 'Instituição', 'Organização'),
+	publicado ENUM('Não', 'Sim') NOT NULL DEFAULT 'Não'
+	);
+------------------------------------------------------
+(Criacao Tabela e Colunas)
+* COM ALERTA NO "Action output":
+[0 row(s) affected, 2 warning(s): 1681 Specifying number of digits for floating point data types is deprecated and will be removed in a future release.
+1681 Specifying number of digits for floating point data types is deprecated and will be removed in a future release.
+]
+	CREATE TABLE IF NOT EXISTS coordenada ( latitude FLOAT(10,6),
+	longitude FLOAT(10,6)
+	);
+------------------------------------------------------
+************************************************************************************************************
+https://www.youtube.com/watch?v=ZTWhdNG963M&list=PLucm8g_ezqNrWAQH2B_0AnrFY5dJcgOLR&index=12&pp=iAQB
+codigo(s):
+(Adicionar Coluna)
+	alter table tb_continente
+	add hemisferio smallint not null;
+------------------------------------------------------
+(Adicionar [?relação], [?chave estrangeira])
+	alter table tb_continente
+	add constraint fk_cod_hemisferio
+	foreign key (cod_hemisferio)
+	references tb_hemisferio (cod_hemisferio);
+************************************************************************************************************

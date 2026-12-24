@@ -1,0 +1,597 @@
+VIDEO: Programação e Desenvolvimento de Banco de Dados1
+	"https://www.youtube.com/watch?v=DQQKMItQcKs"
+(Comandos basicos usando o banco padrão "world")
+-----------------------------------------------------------------------------
+USE world;
+
+SHOW TABLES;
+
+SHOW COLUMNS FROM city;
+
+/*nomes de todas as cidades na tabela cidade com
+nomes inciados por 'Sor'":*/
+
+0 row(s) affected, 2 warning(s): 1681 Specifying number of digits for floating point data types is deprecated and will be removed in a future release.
+1681 Specifying number of digits for floating point data types is deprecated and will be removed in a future release.
+
+/*Encontrar nomes e a população de todas as cidades na tabela cidade com
+nomes iniciados por 'Sor'":*/
+
+/*44 nomes de todas as cidades na tabela cidade com
+nomes iniciados por 'Sor'":*/
+SELECT Name
+FROM City
+WHERE Name LIKE "Sor%";
+
+/*50 /*Encontrar nomes e a população de todas as cidades na tabela cidade com
+nomes iniciados por 'Sor'":*/
+SELECT Name, Population
+FROM city
+WHERE Name LIKE "Sor%";
+
+/*56  nomes, sua polpulação e os paíse4s em que se
+encontram, para todas as cidades com nomes iniciados po 'Sor'":*/
+SELECT city.Name, city.Population,
+country.Name
+FROM city, country
+WHERE city.Name LIKE 'Sor%' AND city.CountryCode = country.Code;
+*****************************************************************************
+
+(Criação de um Banco de Dados)
+-----------------------------------------------------------------------------
+CREATE DATABASE IF NOT EXISTS guiatur
+DEFAULT CHARSET = utf8mb4
+DEFAULT COLLATE = utf8mb4_general_ci;
+
+SHOW CREATE DATABASE guiatur;
+*****************************************************************************
+
+(Criação de tabelas)
+-----------------------------------------------------------------------------
+USE guiatur;
+
+CREATE TABLE IF NOT EXISTS pais (
+id INT NOT NULL AUTO_INCREMENT PRIMARY KEY,
+nome VARCHAR(50) NOT NULL DEFAULT '',
+continente ENUM('Ásia', 'Europa', 'América', 'África', 'Oceania', 'Antártica') NOT NULL DEFAULT 'América',
+codigo CHAR(3) NOT NULL DEFAULT ''
+);
+
+ 
+CREATE TABLE IF NOT EXISTS estado (
+id INT NOT NULL AUTO_INCREMENT PRIMARY KEY,
+nome VARCHAR(50) NOT NULL DEFAULT '',
+sigla CHAR(2) NOT NULL DEFAULT ''
+);
+
+CREATE TABLE IF NOT EXISTS cidade (
+id INT NOT NULL AUTO_INCREMENT PRIMARY KEY,
+nome VARCHAR(50) NOT NULL DEFAULT '',
+populacao INT NOT NULL DEFAULT '0'
+);
+
+CREATE TABLE IF NOT EXISTS ponto_tur (
+id INT NOT NULL AUTO_INCREMENT PRIMARY KEY,
+nome VARCHAR(50) NOT NULL DEFAULT '',
+populacao INT NOT NULL DEFAULT '0',
+tipo ENUM('Atrativo', 'Serviço', 'Equipamento', 'Infraestrutura', 'Instituição', 'Organização'),
+publicado ENUM('Não', 'Sim') NOT NULL DEFAULT 'Não'
+);
+
+CREATE TABLE coordenada (
+latitude FLOAT,
+longitude FLOAT
+);
+*****************************************************************************
+
+(Trabalhando com Tipos de Dado [datahora])
+-----------------------------------------------------------------------------
+CREATE DATABASE IF NOT EXISTS dt;
+
+USE dt;
+
+CREATE TABLE datahora (
+a date,
+b datetime,
+c1 time(5),
+c2 time,
+d year
+);
+
+INSERT INTO datahora
+VALUES
+('2021-09-10',
+'2021-09-10 23:45:10',
+'10:20:45',
+'10:20:45',
+'2021');
+
+SELECT * FROM datahora;
+INSERT INTO datahora
+VALUES
+(2021021,
+20210219222012,
+102045,
+102045,
+2021);
+
+SELECT * FROM datahora;
+*****************************************************************************
+
+VIDEO: Programação e Desenvolvimento de Banco de Dados2
+	"https://www.youtube.com/watch?v=0am3ec1J1ik"
+(Alteraçoes de dados nas tabelas)
+-----------------------------------------------------------------------------
+USE guiatur;
+SHOW TABLES FROM guiatur;
+DESCRIBE pais;
+
+INSERT INTO pais (nome, continente, codigo)
+VALUES
+('Brasil', 'América', 'BRA'),
+('Índia', 'Ásia', 'IDN'),
+('China', 'Ásia', 'CHI'),
+('Japão', 'Ásia', 'JPN');
+
+SELECT * FROM pais;
+
+INSERT INTO estado (nome, sigla)
+VALUES('Maranhão', 'MA'),
+('São Paulo', 'SP'),
+('Santa Catarina', 'SC'),
+('Rio de Janeiro', 'RJ');
+
+SELECT * FROM estado;
+
+INSERT INTO cidade (nome, populacao)
+VALUES('Sorocaba', 700000),
+('Déli', 26000000),
+('Xangai', 22000000),
+('Tóquio', 38000000);
+
+SELECT * FROM cidade;
+
+INSERT INTO ponto_tur (nome, tipo)
+VALUES('Quinzinho de Barros', 'Instituição'),
+('Parque Estadual do Jalapão', 'Atrativo'),
+('Torre Eiffel', 'Atrativo'),
+('Fogo de Chão', 'Serviço');
+SELECT * FROM ponto_tur;
+
+-- alterar para atrativo o primeiro ponto turístico
+UPDATE ponto_tur SET tipo = 'Atrativo' 	WHERE id=1 ;
+SELECT * FROM ponto_tur;
+
+-- alterar o segundo país (Índia) para ter o cód. 'IND'
+UPDATE pais SET codigo = 'IND' WHERE id = 2;
+SELECT * FROM pais;
+
+-- deletar a primeira cidade
+DELETE FROM cidade WHERE id=1;
+SELECT * FROM cidade;
+*****************************************************************************
+
+(Alterações dento do escopo "ALTER TABLE...")
+
+Sintaxe semelhante as clausulas para Criar Tabelas
+-----------------------------------------------------------------------------
+	ADD [COLUMN] (nome_coluna definição_coluna...)
+	CHANGE [COLUMN] nome_antigo nome_novo definição_coluna
+	DROP [COLUMN] nome_coluna
+	RENAME COLUMN antigo_nome_coluna TO novo_nome_coluna
+*****************************************************************************
+
+(Alterações estruturais de Tabela)
+(Renomear Coluna(s)/Tabela(s) [RENAME, MODIFY, CHANGE])
+(Alterar o mecanismo de armazenamento [ENUM que salvo erronemanete])
+-----------------------------------------------------------------------------
+ALTER TABLE pessoas CHANGE antigo novo BIGINT NOT NUL;
+
+ALTER TABLE pessoas MODIFY nome INT NOT NULL;
+
+ALTER TABLE pessoas RENAME COLUMN novo TO antigo;
+*****************************************************************************
+
+(Acrescentar e Deletar coluna(s) em tabela)
+-----------------------------------------------------------------------------
+ALTER TABLE pessoas ADD (NOME char(20) NOT NULL);
+ALTER TABLE pessoas DROP COLUMN nome;
+*****************************************************************************
+
+(Constraints [Chave estrangeira, Exclusao de chave estrangeira para exclusão de respectiva tabela])
+-----------------------------------------------------------------------------
+USE guiatur;
+
+/* determinados países terem mais de
+um idioma, embora um seja determinado com o idioma oficial.
+Nessa relação, temos a cardinalidade de para N */
+
+CREATE TABLE IF NOT EXISTS linguagemPais (
+id INT NOT NULL AUTO_INCREMENT PRIMARY KEY,
+codigoPais INT,
+linguagem VARCHAR(30) NOT NULL DEFAULT '',
+oficial ENUM('Sim', 'Não') NOT NULL DEFAULT'Não'
+);
+
+/*Criar integridade referencial entre as tabelas "linguagemPais" e "pais" */
+ALTER TABLE linguagemPais ADD CONSTRAINT FK_linguagemPais
+FOREIGN KEY (codigoPais) REFERENCES pais(id);
+
+DESCRIBE linguagemPais;
+DESCRIBE pais;
+
+
+/*Modificar o código do país para ser obrigatória a inclusaão*/
+ALTER TABLE linguagemPais
+MODIFY codigoPais INT NOT NULL;
+
+/*Excluir a restrição de chave estrangeira e tabela*/
+ALTER TABLE linguagemPais DROP FOREIGN KEY FK_linguagemPais;
+DROP TABLE linguagemPais;
+*****************************************************************************
+
+(Mais alterações, novo no da função "AsText")
+-----------------------------------------------------------------------------
+USE guiatur;
+
+INSERT INTO ponto_tur (nome, coordenada)
+VALUES ('Ponte da Amizade', POINT (1.123456,3.434343));
+
+SELECT * FROM ponto_tur;
+SELECT *, ST_AsText(coordenada) FROM ponto_tur; -- "ST_AsText()" Replaced "AsText()" since MySql 8.0+ / font:"https://github.com/dimitri/pgloader/issues/1029"
+
+-- Alterar tabela de elementos turísticos, adicionando campos latitude e longitude.
+
+ALTER TABLE ponto_tur ADD coordenada POINT;
+DESCRIBE ponto_tur;
+DROP TABLE IF EXISTS coordenada;
+
+-- Alterar a tabela "Países", adicionando uma nota de 0 a 10 com o nível de interesse para o turísta
+DESCRIBE pais;
+ALTER TABLE pais ADD interesse ENUM('0', '1', '2', '3', '4', '5', '6', '7', '8', '9', '10');
+
+-- Alterar tabela "Cidades", incluindo uma lista com os três melhores restaurantes.alter
+
+DESCRIBE cidade;
+ALTER TABLE cidade ADD melhoresRest VARCHAR(300) DEFAULT ''; 
+
+INSERT INTO ponto_tur (nome, coordenada) VALUES ('Ponte da Amizade', POINT (1.123456,3,434343));
+
+*****************************************************************************
+
+VIDEO: Programação e Desenvolvimento de Banco de Dados3
+	"https://www.youtube.com/watch?v=ARSdmSRBxc4"
+(Junções: INNER JOIN; LEFT JOIN )
+-----------------------------------------------------------------------------
+CREATE DATABASE SuperGames;
+USE SuperGames;
+
+CREATE TABLE localizacao (
+Id INT PRIMARY KEY AUTO_INCREMENT,
+Secao VARCHAR(50) NOT NULL,
+Prateleira INT NOT NULL
+);
+
+CREATE TABLE jogo (
+Cod INT PRIMARY KEY AUTO_INCREMENT,
+Nome VARCHAR(50) NOT NULL,
+Valor DECIMAL(6, 2) NOT NULL,
+Localizacao_Id INT NOT NULL,
+FOREIGN KEY (Localizacao_Id)
+REFERENCES Localizacao (Id)
+);
+
+INSERT localizacao VALUES (0, "Guerra", "001"),
+(0, "Guerra", "002"),
+(0, "Aventura", "100"),
+(0, "Aventura", "101"),
+(0, "RPG", "150"),
+(0, "RPG", "151"),
+(0, "Plataforma 2D", "200"),
+(0, "Plataforma 2D", "201");
+
+INSERT jogo VALUES (0, "COD 3", 125.00, 1),
+(0, "BF 1", 150.00, 2),
+(0, "Zelda BotW", 200.00, 3),
+(0, "Zelda OoT", 99.00, 4),
+(0, "Chrono T", 205.00, 5);
+
+
+SELECT * FROM localizacao;
+SELECT * FROM jogo;
+
+-- Identificar o nome do jogo e a prateleira
+SELECT jogo.nome, localizacao.prateleira
+FROM jogo INNER JOIN localizacao
+ON localizacao.id = jogo.localizacao_Id;
+
+-- Identificar o nome dos jogos da seção de jogos de Aventura
+
+SELECT jogo.nome
+FROM jogo INNER JOIN localizacao
+ON localizacao.id = jogo.localizacao_Id
+WHERE secao = 'Aventura';
+
+-- Identificar TODAS as seções e os respectivos nomes dos
+-- jogos, ordenando as seleções em ordem crescente pelo nome dos jogos.
+
+SELECT localizacao.secao, localizacao.prateleira, jogo.nome
+FROM localizacao LEFT JOIN jogo
+ON localizacao.Id = jogo.localizacao_Id
+ORDER BY jogo.nome ASC;
+*****************************************************************************
+
+(Funções e Funções de agregação [COUNT; MAX; MIN; AVG; SUM])
+-----------------------------------------------------------------------------
+SELECT * FROM jogo;
+SELECT * FROM localizacao;
+-- Desenvolver uma função de agregação que retorne a quantidade
+-- de registros na tabela jogo.
+SELECT COUNT(*) FROM JOGO;
+
+
+-- Desenvolver uma função de agregação que retorne o valor
+-- do jogo de maior preço (valor).
+SELECT MAX(valor) AS "Maior Valor" FROM jogo;
+
+
+
+-- Desenvolver uma função de agregação que retorne o valor
+-- do jogo de menor preço (valor).
+SELECT MIN(valor) AS "Menor Valor" FROM jogo;
+
+
+-- Desenvolver uma função de agregação que retorne o valor
+-- médio dos jogos de guerra
+SELECT AVG(valor) AS "MédiaGuerra"
+FROM jogo INNER JOIN localizacao
+ON localizacao.id = jogo.localizacao_id
+WHERE localizacao.secao = "Guerra";
+
+
+-- Desenvolver uma função de agregação que retorne o
+-- valor total em estoque na loja.
+
+SELECT SUM(valor) AS "TOTAL" FROM jogo;
+*****************************************************************************
+
+(Sub Consultas [IN])
+-----------------------------------------------------------------------------
+USE superGames;
+SELECT * FROM localizacao;
+INSERT jogo VALUES
+(0, "Super Metroid", 205.00, 7),
+(0, "DKC 2", 100.00, 8),
+(0, "FF XV", 120.00, 5),
+(0, "Xenoblade 2", 199.00, 6);
+
+SELECT * FROM jogo;
+
+UPDATE jogo SET valor = valor * 0.5
+WHERE nome = 'BF 1'; -- didn't work !SAFE MODE ?Could it be a COMMIT case?
+
+UPDATE jogo SET valor = valor * 0.5
+WHERE nome = 'COD 3'; -- didn't work !SAFE MODE ?Could it be a COMMIT case?
+
+SELECT * FROM jogo;
+
+CREATE TABLE promocao (
+Promo INT PRIMARY KEY AUTO_INCREMENT,
+Cod_Jogo INT NOT NULL,
+FOREIGN KEY (Cod_Jogo)
+REFERENCES Jogo (Cod)
+);
+
+INSERT promocao VALUES
+(0, 1),
+(0, 2);
+
+SELECT * FROM promocao;
+
+SELECT
+jogo.nome AS 'Título',
+jogo.valor AS 'Preço'
+FROM
+jogo
+WHERE
+jogo.COD IN (SELECT Cod_Jogo FROM promocao);
+
+*****************************************************************************
+
+VIDEO: Programação e Desenvolvimento de Banco de Dados4
+	"https://www.youtube.com/watch?v=ZDgMr_dJwgk"
+(Criação e exclusão de VIEW)
+-----------------------------------------------------------------------------
+CREATE DATABASE litoral;
+USE litoral;
+
+
+CREATE TABLE escuna (
+numero INT PRIMARY KEY,
+nome VARCHAR(30),
+capitao_cpf CHAR(11)
+);
+
+CREATE TABLE destino (
+id INT PRIMARY KEY AUTO_INCREMENT,
+nome VARCHAR(30)
+);
+
+CREATE TABLE passeio (
+id INT PRIMARY KEY AUTO_INCREMENT,
+data DATE,
+hora_saida TIME,
+hora_chegada TIME,
+escuna_numero INT,
+destino_id INT,
+FOREIGN KEY(escuna_numero) REFERENCES escuna(numero),
+FOREIGN KEY(destino_id) REFERENCES destino(id)
+);
+
+INSERT INTO escuna VALUES
+('12345', 'Black Flag', '88888888899'),
+('12346', 'Caveira', '66666666677'),
+('12347', 'Brazuca', '44444444455'),
+('12348', 'Rosa Brilhante 1', '12345678900'),
+('12349', 'Tubarão Ocean', '22222222233'),
+('12340', 'Rosa Brilhante 2', '12345678900');
+
+INSERT INTO destino VALUES
+(0, "Ilha Douradad"),
+(0, "Ilha D'areia fina"),
+(0, "Ilha Encantada"),
+(0, "Ilha dos Ventos"),
+(0, "Ilhinha "),
+(0, "Ilha Torta"),
+(0, "Ilha dos Sonhos"),
+(0, "Ilha do Sono");
+
+INSERT INTO passeio VALUES
+(0,20180102,080000,140000,12345,1),
+(0,20180102,070000,170000,12346,8),
+(0,20180102,080000,140000,12340,3),
+(0,20180103,060000,120000,12347,2),
+(0,20180103,070000,130000,12348,4),
+(0,20180103,080000,140000,12349,6),
+(0,20180103,090000,150000,12345,5),
+(0,20180104,070000,160000,12347,1),
+(0,20180104,070000,170000,12345,3),
+(0,20180104,090000,130000,12349,7),
+(0,20180105,100000,180000,12340,8),
+(0,20180105,090000,130000,12347,7);
+
+
+SELECT * FROM escuna;
+SELECT * FROM destino;
+SELECT * FROM passeio;
+
+SELECT
+	escuna.nome AS "Escuna",
+    destino.nome AS "Ilha",
+    hora_saida AS "Saida",
+    hora_chegada AS "Chegada",
+    Data
+FROM passeio INNER JOIN escuna, destino
+WHERE passeio.escuna_Numero = escuna.numero AND
+		passeio.destino_ID = destino.id
+	ORDER BY passeio.data;
+    
+CREATE VIEW v_consulta AS
+    SELECT
+	escuna.nome AS "Escuna",
+    destino.nome AS "Ilha",
+    hora_saida AS "Saida",
+    hora_chegada AS "Chegada",
+    Data
+FROM passeio INNER JOIN escuna, destino
+WHERE passeio.escuna_Numero = escuna.numero AND
+		passeio.destino_ID = destino.id
+	ORDER BY passeio.data;
+    
+SHOW TABLES;
+
+SELECT * FROM v_consulta;
+
+DROP VIEW v_consulta;
+*****************************************************************************
+
+(SAFE-UPDATEs-DISABLE; SAVEPOINT; ROLLBACK; COMMIT)
+-----------------------------------------------------------------------------
+USE litoral;
+SELECT * FROM destino;
+
+/* Para fazer a alteração do COMMIT para que as alterações
+não sejam gravadas automaticamente */
+SET AUTOCOMMIT = 0;
+
+/* Para criara um ponto de restauração  no banco*/
+SAVEPOINT ponto1; -- Para o savePoint funcionar é preciso Executar a linha com o mesmo!
+
+/* Para fins de teste, a sintaxe a seguir visará gerar o mesmo
+erro cometido pelo colaborador:*/
+UPDATE destino SET Nome = "Pequena Ilha do Mar"; -- ERRO! s/ comando "Where" Gravou "Pequena Ilha do Mar" em todas os registros da coluna [nome]
+/* Dis(arming) SAFE UPDATES [3 METHODS]
+1(declarative [on Script])
+	SET SQL_SAFE_UPDATES = 0; -- disarming
+	SET SQL_SAFE_UPDATES = 1; -- arming
+2(Configuration)
+	Edit/Preferences/SQL Editor/ "checkBox" SafeU Updates (UPDATEs/DELETEs with no restrictions)
+	NECESSARY REINITIATE the SQL Workbench
+3(smartHACK [...>0])
+	UPDATE tabelaX SET declaracaoY WHERE declaracao >0;
+Thanks to
+	"https://www.youtube.com/watch?v=BwqZWcmU6ss"
+*/
+SELECT * FROM destino;
+
+/* Utilizar o ponto de restauração criado e testá-lo */
+ROLLBACK TO SAVEPOINT ponto1;
+SELECT * FROM destino;
+
+/* Gravar as alterações feitas, deve ser utilizado o comando: */
+UPDATE destino SET Nome = "Pequena Ilha do Mar"
+WHERE id = 5;
+SELECT * FROM destino;
+
+COMMIT; -- Com COMMIT a gravação é DEFINITIVA sem ROLLBACK
+
+/* Crie um novo ponto de restauração, pois os mesmos serão apagados pela gravação das alterações:*/
+
+SAVEPOINT ponto2;
+*****************************************************************************
+
+(Criando Funções; Procedimentos)
+-----------------------------------------------------------------------------
+CREATE TABLE vendas (
+	Numero INT PRIMARY KEY AUTO_INCREMENT,
+    DestinoId INT,
+    Embarque DATE,
+    Qtd INT,
+    FOREIGN KEY (DestinoId) REFERENCES destino(id)
+);
+
+INSERT INTO vendas VALUES
+(0,1,20180203,3),
+(0,7,20180203,2),
+(0,5,20180203,1);
+
+ALTER TABLE destino ADD COLUMN Valor DECIMAL(5,2);
+
+SELECT * FROM destino;
+
+UPDATE destino SET 	valor = 100 WHERE id=1;
+UPDATE destino SET 	valor = 120 WHERE id=2;
+UPDATE destino SET 	valor = 80 WHERE id=3;
+UPDATE destino SET 	valor = 90 WHERE id=4;
+UPDATE destino SET 	valor = 100 WHERE id=5;
+UPDATE destino SET 	valor = 150 WHERE id=6;
+UPDATE destino SET 	valor = 120 WHERE id=7;
+UPDATE destino SET 	valor = 180 WHERE id=8;
+SELECT * FROM destino;
+
+-- Criar função
+SET GLOBAL log_bin_trust_function_creators = 1; -- OSVALDO_modification "https://dev.mysql.com/doc/refman/8.0/en/stored-programs-logging.html"
+CREATE FUNCTION fn_desc(x DECIMAL(5,2), y INT) 
+RETURNS DECIMAL(5,2)
+RETURN ((x*y)*0.7); -- Essa função é "insegura" Foi necessario : SET GLOBAL log_bin_trust_function_creators = 1;
+
+SELECT * FROM vendas;
+CREATE PROCEDURE proc_desc (VAR_VendaNumero INT)
+	SELECT
+		(fn_desc(destino.valor, Vendas.Qtd)) As "Valor com desconto",
+        destino.Nome As "Destino",
+        vendas.Qtd AS "Passagens",
+        vendas.Embarque
+	FROM VEndas INNER JOIN destino
+    ON Vendas.DestinoId = destino.Id
+    WHERE Numero = var_VendaNumero;
+    
+CALL proc_desc(1);
+CALL proc_desc(2);
+CALL proc_desc(3);
+
+SELECT * FROM vendas;
+SHOW FUNCTION STATUS;
+DROP FUNCTION fn_desc;
+DROP PROCEDURE proc_desc;
+****************************************************************************
