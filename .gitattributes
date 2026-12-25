@@ -1,2 +1,5 @@
 *.sql linguist-detectable=true
 *.sql linguist-language=SQL
+*.vba linguist-language=VBA
+*.bas linguist-language=VBA
+*.py linguist-langauge=PYTHON
