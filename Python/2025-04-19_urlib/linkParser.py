@@ -1,0 +1,7 @@
+from urllib.parse import urlparse, parse_qs
+
+link = 'https://www.google.com/search?q=lotomania+2426&sca_esv=97e4ebd26cccd6f2&ei=2vcDaJ7JHaOy1sQP5YmlwAY&ved=0ahUKEwiensbl6OSMAxUjmZUCHeVECWgQ4dUDCBA&uact=5&oq=lotomania+2426&gs_lp=Egxnd3Mtd2l6LXNlcnAiDmxvdG9tYW5pYSAyNDI2MgUQABiABDIGEAAYFhgeMgYQABgWGB4yBhAAGBYYHjIFEAAY7wUyBRAAGO8FSJkdUOcQWJwXcAF4AZABAJgBaqABjAOqAQMzLjG4AQPIAQD4AQGYAgWgAusDwgIKEAAYsAMY1gQYR8ICDRAAGIAEGLADGEMYigXCAgoQABiABBhDGIoFwgIOEAAYgAQYsQMYgwEYigWYAwCIBgGQBgqSBwMxLjSgB8sRsgcDMC40uAfSAw&sclient=gws-wiz-serp'
+
+link_tratado = urlparse(link)
+parametros = parse_qs(link_tratado.query)
+print(parametros)

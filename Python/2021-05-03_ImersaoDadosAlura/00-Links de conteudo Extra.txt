@@ -1,0 +1,90 @@
+00-a-links
+	Todas as informações sobre o projeto final você encontra neste repositório.
+		https://github.com/alura-cursos/imersao-dados-desafio-final
+	Neste link, temos o Github do projeto onde está localizado a base de dados e os notebooks das aulas.
+		https://github.com/alura-cursos/imersaodados3
+	Se tiver dificuldades ao utilizar o Colab, acesse este artigo da Alura para entendê-lo.
+		https://www.alura.com.br/artigos/google-colab-o-que-e-e-como-usar
+	E não esqueça, agora no repositório do nosso projeto criamos a vitrine vai lá conferir
+		https://github.com/alura-cursos/imersaodados3
+	Esse projeto foi inspirado em um desafio do Laboratory innovation science at Harvard
+		https://lish.harvard.edu/
+	disponibilizando os dados em uma competição no kaggle.
+		https://www.kaggle.com/c/lish-moa
+	E se tiver qualquer dúvida na hora de criar o seu projeto no github, você pode assistir este vídeo.
+		https://www.youtube.com/watch?v=pn9hLVuIuPI
+
+00-b-Links extras bacanas_Para dar um mergulho ainda mais profundo, dê uma olhada nos links abaixo:
+	Assista esse vídeo para entender mais sobre o Overfit
+		https://www.youtube.com/watch?v=K6HmoMnqeI8
+	Quer entender como funciona o Machine Learning?
+		https://www.youtube.com/watch?v=CAu97npy7zQ
+	Que tal conhecer como é trabalhar com Machine Learning na Europa?
+		https://www.youtube.com/watch?v=dFLrwi4Oz_o&t=1s
+	Otimização de hiperparâmetros
+		https://www.alura.com.br/artigos/otimizacao-de-parametros?utm_source=gnarus&utm_medium=timeline
+
+01-python-pandas-farmacologia
+
+	As respostas para os desafios da aula 01 você encontra neste notebook
+		https://drive.google.com/file/d/1lsJd-K7WmfgnXKMHGkRLMsM3bcYuP-mD/view?usp=sharing
+	Acesse o notebook da Aula 01
+		https://drive.google.com/file/d/1NuII7kQgoXWEDhr3f8E9a6owOSGDnL_r/view?usp=sharing
+	Para dar um mergulho ainda mais profundo, dê uma olhada neste artigo sobre o gráfico de pizza.
+		https://www.alura.com.br/artigos/grafico-de-pizza?utm_source=gnarus&utm_medium=timeline		
+
+02-estatistica-visualizacao-distribuicao
+
+	As respostas para os desafios da aula 02 você encontra neste notebook,
+		https://drive.google.com/file/d/1NuOvnBnAFJQU48drGRiLfQUvkGvA3XT7/view?usp=sharing
+	Acesse o notebook da Aula 02
+		https://drive.google.com/file/d/1s5Ugj6D8OpgZztZI_By4dQ72mcsfucBl/view?usp=sharing
+	Para dar um mergulho ainda mais profundo, dê uma olhada nas documentações do seaborn
+		https://seaborn.pydata.org/
+	e matplotlib,
+		https://matplotlib.org/
+	não esquecendo de também conferir os artigos sobre histogramas,
+		https://www.alura.com.br/artigos/o-que-e-um-histograma?utm_source=gnarus&utm_medium=timeline
+	a função describe
+		https://www.alura.com.br/artigos/ampliando-a-analise-com-describe
+	e boxplot.
+		https://www.alura.com.br/artigos/melhorando-a-analise-com-o-boxplot
+
+03-correlacoes-causa-relacoes-geneticas
+
+	As respostas para os desafios da aula 03 você encontra neste notebook
+		https://drive.google.com/file/d/184faBMXSfR5mLJg_E3yPw_O3koDrupQB/view?usp=sharing
+	Acesse o notebook da Aula 03
+		https://drive.google.com/file/d/11QdqyySAjhpa_69VvYOfwAP2-fzZ9w4e/view?usp=sharing
+	Para dar um mergulho ainda mais profundo, explore o site Spurious correlations para vc ver como a correlação muitas vezes não tem relação alguma com a causalidade.
+		https://www.tylervigen.com/spurious-correlations
+
+04-merge-dados-analise-resultados
+
+	As respostas para os desafios da aula 04 você encontra neste notebook
+		https://drive.google.com/file/d/1OBMzDtg3c38TNNxOgTXOhe-qTXFn_A3e/view?usp=sharing
+	Acesse o notebook da Aula 04.
+		https://colab.research.google.com/drive/1fQLBdspCCpKwPXYKI0u8T9bX7LDg47Yg?usp=sharing
+	Para dar um mergulho ainda mais profundo, dê uma olhada na documentação da função merge.
+		https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.merge.html
+
+05-machine-learning-scikit-learn
+
+	As respostas para os desafios da aula 05
+		https://drive.google.com/file/d/1Uewkts4jc4wp7VBczPzlNIz1UGRiv5Hk/view?usp=sharing
+	Nesta aula, finalmente vamos criar o nosso primeiro modelo de Machine Learning para classificar um novo composto com o intuito de prever se o MoA foi ativado ou não.
+	Para isso, vamos usar a famosa biblioteca scikit-learn para testar a regressão logística e entender o funcionamento de uma árvore de decisão (AD).
+		https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LinearRegression.html
+	Acesse o notebook da Aula 05
+		https://drive.google.com/file/d/1VhVP7Imj2fXDvvj4JDKYXUk9gCIV9RrQ/view?usp=sharing
+
+LIVES DESTA IMERSÃO!
+
+	#1 Live de abertura
+		https://www.youtube.com/watch?v=sRKYnumxhoU&feature=youtu.be
+	#2 GitHub, Portfólio e Projeto Final
+		https://www.youtube.com/watch?v=NMe7DOYDOpc&feature=youtu.be
+	#3 Dicas de Especialistas
+		https://www.youtube.com/watch?v=Igj_3uYqlPo&feature=youtu.be
+	#4 Lançamento do Bootcamp e Encerramento da Imersão
+		https://www.youtube.com/watch?v=weUYCsOIr68

@@ -1,0 +1,216 @@
+ImersãoDados_Alura (2021-05-03_2023-05-03)
+
+01-python-pandas-farmacologia.mp4
+	GoogleDrive/(rightClick,More)
+	GoogleColaboratory(trabalhando no)
+	biblioteca pandas
+	comandos:
+		import pandas as pd
+			(pd sendo alias para chamar a biblioteca "importada")
+		url_dados = 'https://github.com/alura-cursos/imersaodados3/blob/main/dados/dados_experimentos.zip?raw=true'
+			(salvando um arquivo .zip no objeto "url_dados")
+		dados = pd.read_csv(url_dados, compression = 'zip')
+			(descompactar o objeto zipado no objeto "dados")
+		dados
+			(após digitar "dados" aperte as teclas "Shift+Enter" para carregar na tela o conteudo/objeto "csv/dados")
+		dados.head()
+			retorna exibicao 5 primeiras linhas da tabela "dados"
+		dados.shape
+			retorna quantidade (linhas, tabela) da tabela "dados"
+		dados['tratamento']
+			retorna todos os valores da coluna ['tratamento'] da tabela "dados"
+		dados['tratamento'].unique()
+			retorna os valores unicos da coluna ['tratamento'] da tabela "dados"
+		dados['tratamento'].value_counts()
+			retorna contagem dos valores unicos da coluna ['tratamento'] da tabela "dados"
+		dados['tratamento'].value_counts(normalize = true)
+			retorna contagem dos valores da coluna ['tratamento'] em porcentagem parametrizada: "normalize = true"
+		dados['tratamento'].value_counts().plot.pie()
+			retorna contagem dos valores da coluna ['tratamento'] em grafico pie(pizza): "...plot.pie()"
+		dados['tratamento'].value_counts().plot.bar()
+			retorna contagem dos valores da coluna ['tratamento'] em grafico bar(barras): "...plot.bar()"
+		dados['g-0']>0
+			retorna cada "True" ou "False" em cada linha da coluna ['g-0']
+		dados[dados['g-0']>0]
+			(Filtro) Carrega na tela apenas as linhas da coluna em que o valor na coluna ['g-0'] seja maior que 0
+		dados_filtrados = dados[dados['g-0']>0]
+			(guardando a visualização/mascara (linhas com valores maior que 0) em um novo objeto)
+
+02-estatistica-visualizacao-distribuicao.mp4
+	comandos:
+		mapa = {'droga': 'composto'} 
+			(objeto "mapa" dados do dicionario "'droga': 'composto'}")
+		dados.rename(columns=mapa)
+			(Complicando com duas linhas por que?) renomeando a  coluna "droga" para "composto"
+		dados.rename(columns=mapa, inplace=True)
+			"inplace=True" para gravar a renomeação do comando mais acima permanentemente no projeto/dataset
+	biblioteca seaborn
+		import seaborn as sns
+			(sns sendo alias "padrão"(boas praticas) para chamar a biblioteca "importada")
+		import matplotlib.pyplot as plt
+			(plt sendo alias "padrão"(boas praticas) para chamar a biblioteca "importada")
+		sns.set()
+			carrega as configurações padrão dos graficos da biblioteca Seaborn
+		plt.figure(figsize=(10, 8))
+			define o tamanho do espaço/imagem reservada ao grafico que será exibido com o comando "sns.countplot(x..." o qual será chamado mais abaixo
+		cod_compostos = dados['composto'].value_counts().index[0:5]
+			objeto: "cod_compostos" recebe uma lista com os valores das 5 primeiras linhas da coluna : "['composto']"
+		dados.query('composto in  @cod_compostos')
+			(Filtro) Carrega na tela apenas as linhas tabela "dados" que a coluna "composto" contenha un dos valores da lista "cod_compostos" 
+		sns.countplot(x = 'composto', data=dados.query('composto in  @cod_compostos'))
+			Retorna em grafico de barra apenas as linhas filtradas pelo comando "...dados.query('composto in  @cod_compostos'))";
+			sendo a coluna "composto" o eixo "X" do grafico e "...data=..." o que desejamos exibir no grafico
+		ax = sns.countplot(x = 'composto', data=dados.query('composto in  @cod_compostos'))
+			o objeto "ax" recebe o grafico que foi criado com os comandos acima
+		ax.set_title('Top 5 compostos')
+			o trecho ".set_title('Top 5 compostos')" exibe um titulo no grafico/objeto "ax"
+		plt.show()
+			Quando este comando é escrito/executado o grafico será exibido sem a linha tipo "debug"
+		len(dados['g-0'].unique())
+			retorna a contagem de valores unicos na coluna "g-0"
+		dados['g-0'].min()
+			retorna o menor valor encontrado na coluna "g-0"
+		dados['g-0'].max()
+			retorna o maior valor encontrado na coluna "g-0"
+		dados['g-0'].mean()
+			retorna o valor médio encontrado na coluna "g-0"
+		dados.describe()
+			retorna tabela "dados" exibindo uma coluna "count" a qual informa algumas contagens(medias, minimo, maximo, devio padrao e porcentagem dos quartils)
+		dados['g-0'].hist()
+			Exibe um grafico histograma
+		dados['g-0'].hist(bins = 100)
+			o parametro "bins" controla em quantas "caixas" os valores serão distribuidos
+		dados.loc[:, 'g-0': 'g-771'].describe()
+			retorna tabela "dados" exibindo uma coluna "count" a qual informa algumas contagens(medias, minimo, maximo, devio padrao e porcentagem dos quartils)
+			".loc" recebe como parametros o range de linhas e colunas
+			no código acima não foi informado em quais linhas termina e começa a exibição (:)
+			no código acima foi informado em quais colunas termina e começa a exibição (g-0:g-771)
+		dados.loc[:, 'g-0': 'g-771'].describe().T
+			".T" Tranforma (transpose) colunas em linhas
+		dados.loc[:, 'g-0': 'g-771'].describe().T['mean'].hist(bins = 50)
+			combinação dos metodos da descritos acima
+		sna.boxplot(x='g-0' , data=dados)
+			Exibe grafico boxplot da coluna "g-0"	
+		sna.boxplot(x='g-0' , y='tratamento', data=dados)
+			Exibe grafico os boxplot das colunas: "g-0" e "tratamento"
+
+03-correlacoes-causa-relacoes-geneticas
+	biblioteca numpy
+	comandos:
+		pd.crosstab(dados['dose'], dados['tempo'])
+			retorna um tabela de frequencia (linhas 'dose', colunas 'tempo')
+		pd.crosstab([dados['dose'], dados['tempo']], dados['tratamento'])
+			retorna um tabela de frequencia (linhas 'dose'e 'tempo', coluna 'tratamento')
+		pd.crosstab([dados['dose'], dados['tempo']], dados['tratamento'], normalize='index')
+			(normalize='index') retorna os valores das colunas 'com_controle', 'com_droga' normalizados (a soma das duas colunas sendo 1 (100%))
+		pd.crosstab([dados['dose'], dados['tempo']], dados['tratamento'], values=dados['g-0'], aggfunc='mean')
+			retorna a média dos resultados do gene 0 ('g-0')
+		dados[['g-0','g-3']]
+		sns.scatterplot(x='g-0', y='g-3', data=dados)
+			retorna um grafico scatter usando as colunas 'g-0' e 'g-3' como coordenadas cartesianas
+		sna.lmplot(data=dados, x='g-0', y'g-8', line_kws{'color': 'red'})
+			parametro(line_kws{'color': 'red'}) acrescenta uma linha vermelha no comando mais acima
+		sna.lmplot(data=dados, x='g-0', y'g-8', line_kws{'color': 'red'}, col='tratamento')
+			parametro(...col='tratamento') retorna 2 imagens comparando os dois tipos de tratamento
+		dados.loc[:,'g-0':'g-711'].corr()
+			retorna os valores dos niveis de correlacao entre cada elemento das colunas informadas
+		import numpy as np
+		# Compute the correlation matrix
+		corr = dados.loc[:,'g-0':'g-50'].corr()
+
+		# Generate a mask for the upper triangle
+		mask = np.triu(np.ones_like(corr, dtype=bool))
+
+		# Set up the matplotlib figure
+		f, ax = plt.subplots(figsize=(11, 9))
+
+		# Generate a custom diverging colormap
+		cmap = sns.diverging_palette(230, 20, as_cmap=True)
+
+		# Draw the heatmap with the mask and correct aspect ratio
+		sns.heatmap(corr, mask=mask, cmap=cmap, center=0,
+            	square=True, linewidths=.5, cbar_kws={"shrink": .5})
+			(https://seaborn.pydata.org/examples/many_pairwise_correlations.html)
+			trecho de código adquirido no siate do seaborn e sem o parametro "vmax=.3"
+			Retorna um mapa-calor da correlação das colunas informadas
+
+04-merge-dados-analise-resultados.mp4
+	biblioteca pandas
+	comandos:
+		dados_resultados.info()
+			exibe informações da tabela
+		contagem_moa = dados_resultados.select_dtypes('int64').sum().sort_values(ascending=False)
+		contagem_moa
+			Filtrando com ".select"; processa a soma das linhas em que o valor é igual 1 nas colunas da tabela "dados_resultados"; desligando a ordem crescente "ascending=False"
+			Retorna o objeto "contagem_moa"
+		contagem_moa = dados_resultados.drop('id', axis=1).sum().sort_values(ascending=False)
+		contagem_moa
+			Filtrando com ".drop" (exclui) a coluna 'id' e indica apenas colunas "axis=1"; processa a soma das linhas em que o valor é igual 1 nas colunas da tabela "dados_resultados"; desligando a ordem crescente "ascending=False"
+			Retorna o objeto "contagem_moa"
+		dados-resultados['ativo_moa'] = (dados_resultados['n_moa'] != 0)
+			Cria uma nova coluna 'ativo_moa' na tabela "dados-resultados" com os resultado da expressão "... != 0"
+		dados_combinados = pd.merge(dados, dados_resultados[['id', 'n-moa','ativo_moa']],  on='id')
+			Objeto "dados_combinados" recebe a mescla/Merge de duas tabelas; lista de quais colunas exibir "['id', 'n-moa','ativo_moa']"; mesclar pela/na coluna " on='id' "
+
+05-machine-learning-scikit-learn.mp4
+	biblioteca scikit-learn (scikit-learn.org/stable)
+	comandos:
+		
+		from sklearn.linear_model import LogisticRgression
+		from sklearn.linear_model_selection import train_test_split
+		x = dados_combinados.select_dtypes('float64')
+		y = dados_combinados['ativo_moa']
+		x_treino, x_teste, y_treino, y_teste = train_test_split(x, y, test_size = 0.2, random_state=376)
+		modelo_rlogistica = LogisticRegression(max iter=1000)
+		modelo_rlogistica.fit(x_treino, y_treino)
+		modelo_rlogistica.score(x_teste, y_teste)
+
+		from sklearn.dummy import DummyClassifier
+		from sklearn.metrics import accuracy_score
+		modelo_dummy = DummyClassifier('most_frequent')
+		modelo_dummy.fit(x_treino, y_treino)
+		modelo_dummy.predict(x_teste)
+		accuracy_score(y_teste, previsao_dummy)
+
+		from sklearn.tree import DecisonTreeClassifier
+		x = dados_combinados.select_dtypes('float64')
+		y = dados_combinados['ativo_moa']
+		x_treino, x_teste, y_treino, y_teste = train_test_split(x, y, test_size = 0.2, random_state=376)
+		modelo_arvore = DeciciomTreeClassifier(max_depth =3)
+		modelo_arvore.fit(x_treino, Y_treino)
+		modelo_arvore.score(x_teste, y_teste)
+
+		from sklearn import tree
+		fig, ax = plt.subplots(figsize=(15, 10), facecolor='k')
+		tree.plot_tree(modelo_arvore,
+				ax=ax,
+				fontsize=10
+				rounded=True,
+				filled=True,
+				feature_names=x_treino.columns,
+				class_names=['Não Ativado', 'Ativado'])
+		plt.show()
+
+		from sklearn.tree import DecisonTreeClassifier
+		x = dados_combinados.select_dtypes('float64')
+		y = dados_combinados['ativo_moa']
+		x_treino, x_teste, y_treino, y_teste = train_test_split(x, y, test_size = 0.2, random_state=376)
+		teste=[]
+		treino[]
+		for i in range(1,15):
+			modelo_arvore = DeciciomTreeClassifier(max_depth =3)
+			modelo_arvore.fit(x_treino, Y_treino)
+			teste.append(modelo_arvore.score(x_teste, y_teste))
+			treino.append(modelo_arvore.score(x_treino, y_treino))
+
+		dados_combinados.drop(['id', 'n_moa', 'ativo_moa', 'composto'], axis=1)
+		pd.get_dummies(dados_combinados, columns=['tratamento', 'dose', 'tempo'])
+
+		from sklearn.ensemble import RandomForestClassifier
+		x = dados_combinados.drop(['id', 'n_moa', 'ativo_moa'])
+		x = pd.get_dummies(x, columns=['tratamento', 'dose', 'tempo'])
+		y = dados_combinados['ativo_moa']
+		x_treino, x_teste, y_treino, y_teste = train_test_split(x, y, test_size = 0.2, random_state=376)
+		modelo_randomforest = RandomForestClassifier()
+		modelo_randomforest.fit(x_treino, Y_treino)
+		modelo_randomforest.score(x_teste, y_teste)

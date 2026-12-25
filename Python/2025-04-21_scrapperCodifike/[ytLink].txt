@@ -1,0 +1,5 @@
+Codifike
+	Como fazer web scraping com python em sites dinâmicos // O site muda toda hora
+		https://www.youtube.com/watch?v=VGroXCEaBiA
+			https://github.com/fabrimatt/webscrapping/blob/main/scrapping.py
+-------------------------------------------------------------------------------------
