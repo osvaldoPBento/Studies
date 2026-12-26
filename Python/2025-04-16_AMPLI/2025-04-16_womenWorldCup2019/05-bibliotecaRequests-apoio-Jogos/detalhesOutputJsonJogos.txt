@@ -1,0 +1,41 @@
+************************************************************************************
+      data = jogo['datetime']
+nome_time1 = jogo['home_team_country']
+nome_time2 = jogo['away_team_country']
+gols_time1 = jogo['home_team']['goals']
+gols_time2 = jogo['away_team']['goals']
+linha = f"({data}) - {nome_time1} x {nome_time2} = {gols_time1} a {gols_time2}"
+************************************************************************************
+JSON Example
+{"employees":[
+  { "firstName":"John", "lastName":"Doe" },
+  { "firstName":"Anna", "lastName":"Smith" },
+  { "firstName":"Peter", "lastName":"Jones" }
+]}
+************************************************************************************
+...
+home_team': {
+	'country': 'France',
+	'code': 'FRA',
+	'goals': 4,
+	'penalties': 0
+	}
+...
+************************************************************************************
+[
+{
+	"name": "Women's World Cup 2019",
+	"jogo":
+		{
+			"name": "group stage round 1-3",
+			"matches": 
+				{
+					"home_team": {
+	         "country": "France",
+	         "code": "FRA",
+	         "goals": 4,
+	         "penalties": 0
+          }
+				}
+		}
+  }
