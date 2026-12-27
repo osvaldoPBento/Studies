@@ -3,7 +3,7 @@ name: Update Folder Tree
 on:
   push:
     branches:
-      - main
+      - master
 
 jobs:
   build:
