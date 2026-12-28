@@ -3,18 +3,18 @@
 
 <!-- TREE_START -->
 <details open>
-  <summary><img src="https://iconify.design/vscode-icons/default-folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>Studies</b></summary>
+  <summary><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>Studies</b></summary>
   <ul>
 <li>
   <details>
-    <summary><img src="https://iconify.design/vscode-icons/default-folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>Python</b></summary>
+    <summary><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>Python</b></summary>
     <ul>
 <li>
   <details>
-    <summary><img src="https://iconify.design/vscode-icons/default-folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2021-05-03_ImersaoDadosAlura</b></summary>
+    <summary><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2021-05-03_ImersaoDadosAlura</b></summary>
     <ul>
-<li><img src="https://iconify.design/vscode-icons/default-file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2021-05-03_ImersaoDadosAlura/00-Links%20de%20conteudo%20Extra.txt">00-Links de conteudo Extra.txt</a></li>
-<li><img src="https://iconify.design/vscode-icons/default-file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2021-05-03_ImersaoDadosAlura/00-myNotes.txt">00-myNotes.txt</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2021-05-03_ImersaoDadosAlura/00-Links%20de%20conteudo%20Extra.txt">00-Links de conteudo Extra.txt</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2021-05-03_ImersaoDadosAlura/00-myNotes.txt">00-myNotes.txt</a></li>
 <li><img src="https://jsdelivr.net/python/python-original.svg" width="16" height="16" alt="py" align="absmiddle" /> <a href="Python/2021-05-03_ImersaoDadosAlura/01.pandas.pharma.py">01.pandas.pharma.py</a></li>
 <li><img src="https://jsdelivr.net/python/python-original.svg" width="16" height="16" alt="py" align="absmiddle" /> <a href="Python/2021-05-03_ImersaoDadosAlura/02.stat-vis-dist.py">02.stat-vis-dist.py</a></li>
 <li><img src="https://jsdelivr.net/python/python-original.svg" width="16" height="16" alt="py" align="absmiddle" /> <a href="Python/2021-05-03_ImersaoDadosAlura/03.corr-caus-gen-relat.py">03.corr-caus-gen-relat.py</a></li>
@@ -25,9 +25,9 @@
 </li>
 <li>
   <details>
-    <summary><img src="https://iconify.design/vscode-icons/default-folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2023-08-15_graphics</b></summary>
+    <summary><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2023-08-15_graphics</b></summary>
     <ul>
-<li><img src="https://iconify.design/vscode-icons/default-file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2023-08-15_graphics/0_useful_links.txt">0_useful_links.txt</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2023-08-15_graphics/0_useful_links.txt">0_useful_links.txt</a></li>
 <li><img src="https://jsdelivr.net/python/python-original.svg" width="16" height="16" alt="py" align="absmiddle" /> <a href="Python/2023-08-15_graphics/analiticalBarChart_v-1.py">analiticalBarChart_v-1.py</a></li>
 <li><img src="https://jsdelivr.net/python/python-original.svg" width="16" height="16" alt="py" align="absmiddle" /> <a href="Python/2023-08-15_graphics/eachBarTitled.py">eachBarTitled.py</a></li>
 <li><img src="https://jsdelivr.net/python/python-original.svg" width="16" height="16" alt="py" align="absmiddle" /> <a href="Python/2023-08-15_graphics/TwoColorsGrid.py">TwoColorsGrid.py</a></li>
@@ -36,11 +36,11 @@
 </li>
 <li>
   <details>
-    <summary><img src="https://iconify.design/vscode-icons/default-folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2025-04-16_AMPLI</b></summary>
+    <summary><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2025-04-16_AMPLI</b></summary>
     <ul>
 <li>
   <details>
-    <summary><img src="https://iconify.design/vscode-icons/default-folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2025-04-16_built-ins-libs</b></summary>
+    <summary><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2025-04-16_built-ins-libs</b></summary>
     <ul>
 <li><img src="https://jsdelivr.net/python/python-original.svg" width="16" height="16" alt="py" align="absmiddle" /> <a href="Python/2025-04-16_AMPLI/2025-04-16_built-ins-libs/datetime.py">datetime.py</a></li>
 <li><img src="https://jsdelivr.net/python/python-original.svg" width="16" height="16" alt="py" align="absmiddle" /> <a href="Python/2025-04-16_AMPLI/2025-04-16_built-ins-libs/math.py">math.py</a></li>
@@ -53,7 +53,7 @@
 </li>
 <li>
   <details>
-    <summary><img src="https://iconify.design/vscode-icons/default-folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2025-04-16_csvETL</b></summary>
+    <summary><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2025-04-16_csvETL</b></summary>
     <ul>
 <li><img src="https://jsdelivr.net/python/python-original.svg" width="16" height="16" alt="py" align="absmiddle" /> <a href="Python/2025-04-16_AMPLI/2025-04-16_csvETL/ETLfromCSV.py">ETLfromCSV.py</a></li>
 </ul>
@@ -61,7 +61,7 @@
 </li>
 <li>
   <details>
-    <summary><img src="https://iconify.design/vscode-icons/default-folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2025-04-16_IMC</b></summary>
+    <summary><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2025-04-16_IMC</b></summary>
     <ul>
 <li><img src="https://jsdelivr.net/python/python-original.svg" width="16" height="16" alt="py" align="absmiddle" /> <a href="Python/2025-04-16_AMPLI/2025-04-16_IMC/calcIMC.py">calcIMC.py</a></li>
 </ul>
@@ -69,7 +69,7 @@
 </li>
 <li>
   <details>
-    <summary><img src="https://iconify.design/vscode-icons/default-folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2025-04-16_introVisData</b></summary>
+    <summary><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2025-04-16_introVisData</b></summary>
     <ul>
 <li><img src="https://jsdelivr.net/python/python-original.svg" width="16" height="16" alt="py" align="absmiddle" /> <a href="Python/2025-04-16_AMPLI/2025-04-16_introVisData/introVisData01.py">introVisData01.py</a></li>
 <li><img src="https://jsdelivr.net/python/python-original.svg" width="16" height="16" alt="py" align="absmiddle" /> <a href="Python/2025-04-16_AMPLI/2025-04-16_introVisData/introVisData02.py">introVisData02.py</a></li>
@@ -97,7 +97,7 @@
 </li>
 <li>
   <details>
-    <summary><img src="https://iconify.design/vscode-icons/default-folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2025-04-16_pdDtFrame</b></summary>
+    <summary><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2025-04-16_pdDtFrame</b></summary>
     <ul>
 <li><img src="https://jsdelivr.net/python/python-original.svg" width="16" height="16" alt="py" align="absmiddle" /> <a href="Python/2025-04-16_AMPLI/2025-04-16_pdDtFrame/pandasDframe_01.py">pandasDframe_01.py</a></li>
 <li><img src="https://jsdelivr.net/python/python-original.svg" width="16" height="16" alt="py" align="absmiddle" /> <a href="Python/2025-04-16_AMPLI/2025-04-16_pdDtFrame/pandasDframe_02.py">pandasDframe_02.py</a></li>
@@ -111,7 +111,7 @@
 </li>
 <li>
   <details>
-    <summary><img src="https://iconify.design/vscode-icons/default-folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2025-04-16_pdJsonAPI</b></summary>
+    <summary><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2025-04-16_pdJsonAPI</b></summary>
     <ul>
 <li><img src="https://jsdelivr.net/python/python-original.svg" width="16" height="16" alt="py" align="absmiddle" /> <a href="Python/2025-04-16_AMPLI/2025-04-16_pdJsonAPI/pandasJsonAPI_01.py">pandasJsonAPI_01.py</a></li>
 <li><img src="https://jsdelivr.net/python/python-original.svg" width="16" height="16" alt="py" align="absmiddle" /> <a href="Python/2025-04-16_AMPLI/2025-04-16_pdJsonAPI/pandasJsonAPI_02.py">pandasJsonAPI_02.py</a></li>
@@ -126,7 +126,7 @@
 </li>
 <li>
   <details>
-    <summary><img src="https://iconify.design/vscode-icons/default-folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2025-04-16_POO</b></summary>
+    <summary><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2025-04-16_POO</b></summary>
     <ul>
 <li><img src="https://jsdelivr.net/python/python-original.svg" width="16" height="16" alt="py" align="absmiddle" /> <a href="Python/2025-04-16_AMPLI/2025-04-16_POO/01-mensagem_CLASSE-METODO.py">01-mensagem_CLASSE-METODO.py</a></li>
 <li><img src="https://jsdelivr.net/python/python-original.svg" width="16" height="16" alt="py" align="absmiddle" /> <a href="Python/2025-04-16_AMPLI/2025-04-16_POO/02-calculadora_CLASSE-METODO.py">02-calculadora_CLASSE-METODO.py</a></li>
@@ -145,7 +145,7 @@
 </li>
 <li>
   <details>
-    <summary><img src="https://iconify.design/vscode-icons/default-folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2025-04-16_requestAPI</b></summary>
+    <summary><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2025-04-16_requestAPI</b></summary>
     <ul>
 <li><img src="https://jsdelivr.net/python/python-original.svg" width="16" height="16" alt="py" align="absmiddle" /> <a href="Python/2025-04-16_AMPLI/2025-04-16_requestAPI/IBGE_01-codigo-bruto.py">IBGE_01-codigo-bruto.py</a></li>
 <li><img src="https://jsdelivr.net/python/python-original.svg" width="16" height="16" alt="py" align="absmiddle" /> <a href="Python/2025-04-16_AMPLI/2025-04-16_requestAPI/IBGE_02-classe_e_metodo.py">IBGE_02-classe_e_metodo.py</a></li>
@@ -154,7 +154,7 @@
 </li>
 <li>
   <details>
-    <summary><img src="https://iconify.design/vscode-icons/default-folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2025-04-16_scrapping</b></summary>
+    <summary><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2025-04-16_scrapping</b></summary>
     <ul>
 <li><img src="https://jsdelivr.net/python/python-original.svg" width="16" height="16" alt="py" align="absmiddle" /> <a href="Python/2025-04-16_AMPLI/2025-04-16_scrapping/raspDados_00.py">raspDados_00.py</a></li>
 <li><img src="https://jsdelivr.net/python/python-original.svg" width="16" height="16" alt="py" align="absmiddle" /> <a href="Python/2025-04-16_AMPLI/2025-04-16_scrapping/raspDados_01.py">raspDados_01.py</a></li>
@@ -166,7 +166,7 @@
 </li>
 <li>
   <details>
-    <summary><img src="https://iconify.design/vscode-icons/default-folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2025-04-16_sqllite3</b></summary>
+    <summary><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2025-04-16_sqllite3</b></summary>
     <ul>
 <li><img src="https://jsdelivr.net/python/python-original.svg" width="16" height="16" alt="py" align="absmiddle" /> <a href="Python/2025-04-16_AMPLI/2025-04-16_sqllite3/criarBD_01.py">criarBD_01.py</a></li>
 <li><img src="https://jsdelivr.net/python/python-original.svg" width="16" height="16" alt="py" align="absmiddle" /> <a href="Python/2025-04-16_AMPLI/2025-04-16_sqllite3/criarBD_02.py">criarBD_02.py</a></li>
@@ -183,7 +183,7 @@
 </li>
 <li>
   <details>
-    <summary><img src="https://iconify.design/vscode-icons/default-folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2025-04-16_webScrapGlo</b></summary>
+    <summary><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2025-04-16_webScrapGlo</b></summary>
     <ul>
 <li><img src="https://jsdelivr.net/python/python-original.svg" width="16" height="16" alt="py" align="absmiddle" /> <a href="Python/2025-04-16_AMPLI/2025-04-16_webScrapGlo/01.py">01.py</a></li>
 <li><img src="https://jsdelivr.net/python/python-original.svg" width="16" height="16" alt="py" align="absmiddle" /> <a href="Python/2025-04-16_AMPLI/2025-04-16_webScrapGlo/02.py">02.py</a></li>
@@ -193,16 +193,16 @@
 </li>
 <li>
   <details>
-    <summary><img src="https://iconify.design/vscode-icons/default-folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2025-04-16_womenWorldCup2019</b></summary>
+    <summary><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2025-04-16_womenWorldCup2019</b></summary>
     <ul>
 <li>
   <details>
-    <summary><img src="https://iconify.design/vscode-icons/default-folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>05-bibliotecaRequests-apoio-Jogos</b></summary>
+    <summary><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>05-bibliotecaRequests-apoio-Jogos</b></summary>
     <ul>
-<li><img src="https://iconify.design/vscode-icons/default-file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2025-04-16_AMPLI/2025-04-16_womenWorldCup2019/05-bibliotecaRequests-apoio-Jogos/detalhesOutputJsonJogos.txt">detalhesOutputJsonJogos.txt</a></li>
-<li><img src="https://iconify.design/vscode-icons/default-file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2025-04-16_AMPLI/2025-04-16_womenWorldCup2019/05-bibliotecaRequests-apoio-Jogos/jogos.JASON%28my%20guest%29.txt">jogos.JASON(my guest).txt</a></li>
-<li><img src="https://iconify.design/vscode-icons/file-type-pdf2.svg" width="16" height="16" alt="pdf" align="absmiddle" /> <a href="Python/2025-04-16_AMPLI/2025-04-16_womenWorldCup2019/05-bibliotecaRequests-apoio-Jogos/match-schedule-fifa-womens-world-cup-france-2019.pdf">match-schedule-fifa-womens-world-cup-france-2019.pdf</a></li>
-<li><img src="https://iconify.design/vscode-icons/default-file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2025-04-16_AMPLI/2025-04-16_womenWorldCup2019/05-bibliotecaRequests-apoio-Jogos/relatorio_jogos.txt">relatorio_jogos.txt</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2025-04-16_AMPLI/2025-04-16_womenWorldCup2019/05-bibliotecaRequests-apoio-Jogos/detalhesOutputJsonJogos.txt">detalhesOutputJsonJogos.txt</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2025-04-16_AMPLI/2025-04-16_womenWorldCup2019/05-bibliotecaRequests-apoio-Jogos/jogos.JASON%28my%20guest%29.txt">jogos.JASON(my guest).txt</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/file_type_pdf2.svg" width="16" height="16" alt="pdf" align="absmiddle" /> <a href="Python/2025-04-16_AMPLI/2025-04-16_womenWorldCup2019/05-bibliotecaRequests-apoio-Jogos/match-schedule-fifa-womens-world-cup-france-2019.pdf">match-schedule-fifa-womens-world-cup-france-2019.pdf</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2025-04-16_AMPLI/2025-04-16_womenWorldCup2019/05-bibliotecaRequests-apoio-Jogos/relatorio_jogos.txt">relatorio_jogos.txt</a></li>
 </ul>
   </details>
 </li>
@@ -215,7 +215,7 @@
 </li>
 <li>
   <details>
-    <summary><img src="https://iconify.design/vscode-icons/default-folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2025-04-18_(math)funcs</b></summary>
+    <summary><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2025-04-18_(math)funcs</b></summary>
     <ul>
 <li><img src="https://jsdelivr.net/python/python-original.svg" width="16" height="16" alt="py" align="absmiddle" /> <a href="Python/2025-04-16_AMPLI/2025-04-18_%28math%29funcs/algumasOpMatematicas.py">algumasOpMatematicas.py</a></li>
 <li><img src="https://jsdelivr.net/python/python-original.svg" width="16" height="16" alt="py" align="absmiddle" /> <a href="Python/2025-04-16_AMPLI/2025-04-18_%28math%29funcs/equacao.py">equacao.py</a></li>
@@ -227,7 +227,7 @@
 </li>
 <li>
   <details>
-    <summary><img src="https://iconify.design/vscode-icons/default-folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2025-04-18_array</b></summary>
+    <summary><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2025-04-18_array</b></summary>
     <ul>
 <li><img src="https://jsdelivr.net/python/python-original.svg" width="16" height="16" alt="py" align="absmiddle" /> <a href="Python/2025-04-16_AMPLI/2025-04-18_array/numpy_array_1.py">numpy_array_1.py</a></li>
 <li><img src="https://jsdelivr.net/python/python-original.svg" width="16" height="16" alt="py" align="absmiddle" /> <a href="Python/2025-04-16_AMPLI/2025-04-18_array/numpy_array_2.py">numpy_array_2.py</a></li>
@@ -236,7 +236,7 @@
 </li>
 <li>
   <details>
-    <summary><img src="https://iconify.design/vscode-icons/default-folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2025-04-18_dicionario</b></summary>
+    <summary><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2025-04-18_dicionario</b></summary>
     <ul>
 <li><img src="https://jsdelivr.net/python/python-original.svg" width="16" height="16" alt="py" align="absmiddle" /> <a href="Python/2025-04-16_AMPLI/2025-04-18_dicionario/dicionario_playingWith_0.py">dicionario_playingWith_0.py</a></li>
 <li><img src="https://jsdelivr.net/python/python-original.svg" width="16" height="16" alt="py" align="absmiddle" /> <a href="Python/2025-04-16_AMPLI/2025-04-18_dicionario/dicionario_playingWith_1.py">dicionario_playingWith_1.py</a></li>
@@ -246,7 +246,7 @@
 </li>
 <li>
   <details>
-    <summary><img src="https://iconify.design/vscode-icons/default-folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2025-04-18_functions(built-ins)</b></summary>
+    <summary><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2025-04-18_functions(built-ins)</b></summary>
     <ul>
 <li><img src="https://jsdelivr.net/python/python-original.svg" width="16" height="16" alt="py" align="absmiddle" /> <a href="Python/2025-04-16_AMPLI/2025-04-18_functions%28built-ins%29/function_args%28quantVariavel%29.py">function_args(quantVariavel).py</a></li>
 <li><img src="https://jsdelivr.net/python/python-original.svg" width="16" height="16" alt="py" align="absmiddle" /> <a href="Python/2025-04-16_AMPLI/2025-04-18_functions%28built-ins%29/function_break.py">function_break.py</a></li>
@@ -298,7 +298,7 @@
 </li>
 <li>
   <details>
-    <summary><img src="https://iconify.design/vscode-icons/default-folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2025-04-18_monthWriter</b></summary>
+    <summary><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2025-04-18_monthWriter</b></summary>
     <ul>
 <li><img src="https://jsdelivr.net/python/python-original.svg" width="16" height="16" alt="py" align="absmiddle" /> <a href="Python/2025-04-16_AMPLI/2025-04-18_monthWriter/mesParaExtenso.py">mesParaExtenso.py</a></li>
 </ul>
@@ -306,7 +306,7 @@
 </li>
 <li>
   <details>
-    <summary><img src="https://iconify.design/vscode-icons/default-folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2025-04-18_recurfuncs</b></summary>
+    <summary><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2025-04-18_recurfuncs</b></summary>
     <ul>
 <li><img src="https://jsdelivr.net/python/python-original.svg" width="16" height="16" alt="py" align="absmiddle" /> <a href="Python/2025-04-16_AMPLI/2025-04-18_recurfuncs/recursivas%201%20fatorial.py">recursivas 1 fatorial.py</a></li>
 <li><img src="https://jsdelivr.net/python/python-original.svg" width="16" height="16" alt="py" align="absmiddle" /> <a href="Python/2025-04-16_AMPLI/2025-04-18_recurfuncs/recursivas%202%20fibonacci.py">recursivas 2 fibonacci.py</a></li>
@@ -315,7 +315,7 @@
 </li>
 <li>
   <details>
-    <summary><img src="https://iconify.design/vscode-icons/default-folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2025-04-18_search-algo</b></summary>
+    <summary><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2025-04-18_search-algo</b></summary>
     <ul>
 <li><img src="https://jsdelivr.net/python/python-original.svg" width="16" height="16" alt="py" align="absmiddle" /> <a href="Python/2025-04-16_AMPLI/2025-04-18_search-algo/binary.py">binary.py</a></li>
 <li><img src="https://jsdelivr.net/python/python-original.svg" width="16" height="16" alt="py" align="absmiddle" /> <a href="Python/2025-04-16_AMPLI/2025-04-18_search-algo/linear_0.py">linear_0.py</a></li>
@@ -329,7 +329,7 @@
 </li>
 <li>
   <details>
-    <summary><img src="https://iconify.design/vscode-icons/default-folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2025-04-18_sorters</b></summary>
+    <summary><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2025-04-18_sorters</b></summary>
     <ul>
 <li><img src="https://jsdelivr.net/python/python-original.svg" width="16" height="16" alt="py" align="absmiddle" /> <a href="Python/2025-04-16_AMPLI/2025-04-18_sorters/bubble.py">bubble.py</a></li>
 <li><img src="https://jsdelivr.net/python/python-original.svg" width="16" height="16" alt="py" align="absmiddle" /> <a href="Python/2025-04-16_AMPLI/2025-04-18_sorters/insertion.py">insertion.py</a></li>
@@ -349,7 +349,7 @@
 </li>
 <li>
   <details>
-    <summary><img src="https://iconify.design/vscode-icons/default-folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2025-04-18_workingWtext</b></summary>
+    <summary><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2025-04-18_workingWtext</b></summary>
     <ul>
 <li><img src="https://jsdelivr.net/python/python-original.svg" width="16" height="16" alt="py" align="absmiddle" /> <a href="Python/2025-04-16_AMPLI/2025-04-18_workingWtext/1-formatChars.py">1-formatChars.py</a></li>
 <li><img src="https://jsdelivr.net/python/python-original.svg" width="16" height="16" alt="py" align="absmiddle" /> <a href="Python/2025-04-16_AMPLI/2025-04-18_workingWtext/2-formatPrintVarText.py">2-formatPrintVarText.py</a></li>
@@ -363,53 +363,53 @@
 </li>
 <li>
   <details>
-    <summary><img src="https://iconify.design/vscode-icons/default-folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>satelites</b></summary>
+    <summary><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>satelites</b></summary>
     <ul>
-<li><img src="https://iconify.design/vscode-icons/file-type-excel.svg" width="16" height="16" alt="csv" align="absmiddle" /> <a href="Python/2025-04-16_AMPLI/satelites/direitos_satelites_ordenado_por_operadora.csv">direitos_satelites_ordenado_por_operadora.csv</a></li>
-<li><img src="https://iconify.design/vscode-icons/file-type-excel.svg" width="16" height="16" alt="csv" align="absmiddle" /> <a href="Python/2025-04-16_AMPLI/satelites/direitos_satelites_ordenado_por_posicao.csv">direitos_satelites_ordenado_por_posicao.csv</a></li>
-<li><img src="https://iconify.design/vscode-icons/file-type-excel.svg" width="16" height="16" alt="csv" align="absmiddle" /> <a href="Python/2025-04-16_AMPLI/satelites/documentos_satelites.csv">documentos_satelites.csv</a></li>
-<li><img src="https://iconify.design/vscode-icons/file-type-excel.svg" width="16" height="16" alt="csv" align="absmiddle" /> <a href="Python/2025-04-16_AMPLI/satelites/operadoras_representantes.csv">operadoras_representantes.csv</a></li>
-<li><img src="https://iconify.design/vscode-icons/file-type-excel.svg" width="16" height="16" alt="csv" align="absmiddle" /> <a href="Python/2025-04-16_AMPLI/satelites/redes_brasileiras.csv">redes_brasileiras.csv</a></li>
-<li><img src="https://iconify.design/vscode-icons/file-type-excel.svg" width="16" height="16" alt="csv" align="absmiddle" /> <a href="Python/2025-04-16_AMPLI/satelites/satelites_operando_comercialmente.csv">satelites_operando_comercialmente.csv</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/file_type_excel.svg" width="16" height="16" alt="csv" align="absmiddle" /> <a href="Python/2025-04-16_AMPLI/satelites/direitos_satelites_ordenado_por_operadora.csv">direitos_satelites_ordenado_por_operadora.csv</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/file_type_excel.svg" width="16" height="16" alt="csv" align="absmiddle" /> <a href="Python/2025-04-16_AMPLI/satelites/direitos_satelites_ordenado_por_posicao.csv">direitos_satelites_ordenado_por_posicao.csv</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/file_type_excel.svg" width="16" height="16" alt="csv" align="absmiddle" /> <a href="Python/2025-04-16_AMPLI/satelites/documentos_satelites.csv">documentos_satelites.csv</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/file_type_excel.svg" width="16" height="16" alt="csv" align="absmiddle" /> <a href="Python/2025-04-16_AMPLI/satelites/operadoras_representantes.csv">operadoras_representantes.csv</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/file_type_excel.svg" width="16" height="16" alt="csv" align="absmiddle" /> <a href="Python/2025-04-16_AMPLI/satelites/redes_brasileiras.csv">redes_brasileiras.csv</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/file_type_excel.svg" width="16" height="16" alt="csv" align="absmiddle" /> <a href="Python/2025-04-16_AMPLI/satelites/satelites_operando_comercialmente.csv">satelites_operando_comercialmente.csv</a></li>
 </ul>
   </details>
 </li>
 <li>
   <details>
-    <summary><img src="https://iconify.design/vscode-icons/default-folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>zCSVs</b></summary>
+    <summary><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>zCSVs</b></summary>
     <ul>
-<li><img src="https://iconify.design/vscode-icons/file-type-excel.svg" width="16" height="16" alt="csv" align="absmiddle" /> <a href="Python/2025-04-16_AMPLI/zCSVs/banklist.csv">banklist.csv</a></li>
-<li><img src="https://iconify.design/vscode-icons/file-type-excel.svg" width="16" height="16" alt="csv" align="absmiddle" /> <a href="Python/2025-04-16_AMPLI/zCSVs/cities.csv">cities.csv</a></li>
-<li><img src="https://iconify.design/vscode-icons/file-type-excel.svg" width="16" height="16" alt="csv" align="absmiddle" /> <a href="Python/2025-04-16_AMPLI/zCSVs/dados_selic.csv">dados_selic.csv</a></li>
-<li><img src="https://iconify.design/vscode-icons/file-type-excel.svg" width="16" height="16" alt="csv" align="absmiddle" /> <a href="Python/2025-04-16_AMPLI/zCSVs/exportacao-etanol-hidratado-2012-2021-m3-jul21.csv">exportacao-etanol-hidratado-2012-2021-m3-jul21.csv</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/file_type_excel.svg" width="16" height="16" alt="csv" align="absmiddle" /> <a href="Python/2025-04-16_AMPLI/zCSVs/banklist.csv">banklist.csv</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/file_type_excel.svg" width="16" height="16" alt="csv" align="absmiddle" /> <a href="Python/2025-04-16_AMPLI/zCSVs/cities.csv">cities.csv</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/file_type_excel.svg" width="16" height="16" alt="csv" align="absmiddle" /> <a href="Python/2025-04-16_AMPLI/zCSVs/dados_selic.csv">dados_selic.csv</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/file_type_excel.svg" width="16" height="16" alt="csv" align="absmiddle" /> <a href="Python/2025-04-16_AMPLI/zCSVs/exportacao-etanol-hidratado-2012-2021-m3-jul21.csv">exportacao-etanol-hidratado-2012-2021-m3-jul21.csv</a></li>
 </ul>
   </details>
 </li>
-<li><img src="https://iconify.design/vscode-icons/default-file.svg" width="16" height="16" alt="" align="absmiddle" /> <a href="Python/2025-04-16_AMPLI/blob">blob</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_file.svg" width="16" height="16" alt="" align="absmiddle" /> <a href="Python/2025-04-16_AMPLI/blob">blob</a></li>
 </ul>
   </details>
 </li>
 <li>
   <details>
-    <summary><img src="https://iconify.design/vscode-icons/default-folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2025-04-19_request</b></summary>
+    <summary><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2025-04-19_request</b></summary>
     <ul>
 <li>
   <details>
-    <summary><img src="https://iconify.design/vscode-icons/default-folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>source_and_notes</b></summary>
+    <summary><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>source_and_notes</b></summary>
     <ul>
-<li><img src="https://iconify.design/vscode-icons/default-file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2025-04-19_request/source_and_notes/request-get_text.txt">request-get_text.txt</a></li>
-<li><img src="https://iconify.design/vscode-icons/default-file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2025-04-19_request/source_and_notes/request-post_json.txt">request-post_json.txt</a></li>
-<li><img src="https://iconify.design/vscode-icons/default-file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2025-04-19_request/source_and_notes/request-post_text.txt">request-post_text.txt</a></li>
-<li><img src="https://iconify.design/vscode-icons/default-file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2025-04-19_request/source_and_notes/request_content.txt">request_content.txt</a></li>
-<li><img src="https://iconify.design/vscode-icons/default-file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2025-04-19_request/source_and_notes/request_dir.txt">request_dir.txt</a></li>
-<li><img src="https://iconify.design/vscode-icons/default-file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2025-04-19_request/source_and_notes/request_headers.txt">request_headers.txt</a></li>
-<li><img src="https://iconify.design/vscode-icons/default-file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2025-04-19_request/source_and_notes/request_help.txt">request_help.txt</a></li>
-<li><img src="https://iconify.design/vscode-icons/default-file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2025-04-19_request/source_and_notes/request_text.txt">request_text.txt</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2025-04-19_request/source_and_notes/request-get_text.txt">request-get_text.txt</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2025-04-19_request/source_and_notes/request-post_json.txt">request-post_json.txt</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2025-04-19_request/source_and_notes/request-post_text.txt">request-post_text.txt</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2025-04-19_request/source_and_notes/request_content.txt">request_content.txt</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2025-04-19_request/source_and_notes/request_dir.txt">request_dir.txt</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2025-04-19_request/source_and_notes/request_headers.txt">request_headers.txt</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2025-04-19_request/source_and_notes/request_help.txt">request_help.txt</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2025-04-19_request/source_and_notes/request_text.txt">request_text.txt</a></li>
 </ul>
   </details>
 </li>
-<li><img src="https://iconify.design/vscode-icons/default-file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2025-04-19_request/_linkVideo.txt">_linkVideo.txt</a></li>
-<li><img src="https://iconify.design/vscode-icons/default-file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2025-04-19_request/_what-it-does.txt">_what-it-does.txt</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2025-04-19_request/_linkVideo.txt">_linkVideo.txt</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2025-04-19_request/_what-it-does.txt">_what-it-does.txt</a></li>
 <li><img src="https://jsdelivr.net/python/python-original.svg" width="16" height="16" alt="py" align="absmiddle" /> <a href="Python/2025-04-19_request/imageDownLoader.py">imageDownLoader.py</a></li>
 <li><img src="https://jsdelivr.net/python/python-original.svg" width="16" height="16" alt="py" align="absmiddle" /> <a href="Python/2025-04-19_request/request-get.py">request-get.py</a></li>
 <li><img src="https://jsdelivr.net/python/python-original.svg" width="16" height="16" alt="py" align="absmiddle" /> <a href="Python/2025-04-19_request/request-post.py">request-post.py</a></li>
@@ -419,16 +419,16 @@
 </li>
 <li>
   <details>
-    <summary><img src="https://iconify.design/vscode-icons/default-folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2025-04-19_scrapperNeuraNine</b></summary>
+    <summary><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2025-04-19_scrapperNeuraNine</b></summary>
     <ul>
-<li><img src="https://iconify.design/vscode-icons/default-file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2025-04-19_scrapperNeuraNine/%5BytLink%5D.txt">[ytLink].txt</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2025-04-19_scrapperNeuraNine/%5BytLink%5D.txt">[ytLink].txt</a></li>
 <li><img src="https://jsdelivr.net/python/python-original.svg" width="16" height="16" alt="py" align="absmiddle" /> <a href="Python/2025-04-19_scrapperNeuraNine/scrapperNeuraNine.py">scrapperNeuraNine.py</a></li>
 </ul>
   </details>
 </li>
 <li>
   <details>
-    <summary><img src="https://iconify.design/vscode-icons/default-folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2025-04-19_urlib</b></summary>
+    <summary><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2025-04-19_urlib</b></summary>
     <ul>
 <li><img src="https://jsdelivr.net/python/python-original.svg" width="16" height="16" alt="py" align="absmiddle" /> <a href="Python/2025-04-19_urlib/linkParser.py">linkParser.py</a></li>
 </ul>
@@ -436,30 +436,30 @@
 </li>
 <li>
   <details>
-    <summary><img src="https://iconify.design/vscode-icons/default-folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2025-04-21_scrapperCodifike</b></summary>
+    <summary><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2025-04-21_scrapperCodifike</b></summary>
     <ul>
-<li><img src="https://iconify.design/vscode-icons/default-file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2025-04-21_scrapperCodifike/%5BytLink%5D.txt">[ytLink].txt</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2025-04-21_scrapperCodifike/%5BytLink%5D.txt">[ytLink].txt</a></li>
 <li><img src="https://jsdelivr.net/python/python-original.svg" width="16" height="16" alt="py" align="absmiddle" /> <a href="Python/2025-04-21_scrapperCodifike/scrapperCodifike.py">scrapperCodifike.py</a></li>
 </ul>
   </details>
 </li>
 <li>
   <details>
-    <summary><img src="https://iconify.design/vscode-icons/default-folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2026-02-06_cs50w6</b></summary>
+    <summary><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2026-02-06_cs50w6</b></summary>
     <ul>
-<li><img src="https://iconify.design/vscode-icons/default-file.svg" width="16" height="16" alt="lnk" align="absmiddle" /> <a href="Python/2026-02-06_cs50w6/cash%20-%20Atalho.lnk">cash - Atalho.lnk</a></li>
-<li><img src="https://iconify.design/vscode-icons/default-file.svg" width="16" height="16" alt="lnk" align="absmiddle" /> <a href="Python/2026-02-06_cs50w6/credit%20-%20Atalho.lnk">credit - Atalho.lnk</a></li>
-<li><img src="https://iconify.design/vscode-icons/default-file.svg" width="16" height="16" alt="lnk" align="absmiddle" /> <a href="Python/2026-02-06_cs50w6/dna%20-%20Atalho.lnk">dna - Atalho.lnk</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_file.svg" width="16" height="16" alt="lnk" align="absmiddle" /> <a href="Python/2026-02-06_cs50w6/cash%20-%20Atalho.lnk">cash - Atalho.lnk</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_file.svg" width="16" height="16" alt="lnk" align="absmiddle" /> <a href="Python/2026-02-06_cs50w6/credit%20-%20Atalho.lnk">credit - Atalho.lnk</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_file.svg" width="16" height="16" alt="lnk" align="absmiddle" /> <a href="Python/2026-02-06_cs50w6/dna%20-%20Atalho.lnk">dna - Atalho.lnk</a></li>
 </ul>
   </details>
 </li>
 <li>
   <details>
-    <summary><img src="https://iconify.design/vscode-icons/default-folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2026-06_01_cs50w6</b></summary>
+    <summary><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2026-06_01_cs50w6</b></summary>
     <ul>
 <li>
   <details>
-    <summary><img src="https://iconify.design/vscode-icons/default-folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>cash</b></summary>
+    <summary><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>cash</b></summary>
     <ul>
 <li><img src="https://jsdelivr.net/python/python-original.svg" width="16" height="16" alt="py" align="absmiddle" /> <a href="Python/2026-06_01_cs50w6/cash/cash.py">cash.py</a></li>
 </ul>
@@ -467,55 +467,55 @@
 </li>
 <li>
   <details>
-    <summary><img src="https://iconify.design/vscode-icons/default-folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>credit</b></summary>
+    <summary><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>credit</b></summary>
     <ul>
-<li><img src="https://iconify.design/vscode-icons/default-file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2026-06_01_cs50w6/credit/card-numbers.txt">card-numbers.txt</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2026-06_01_cs50w6/credit/card-numbers.txt">card-numbers.txt</a></li>
 <li><img src="https://jsdelivr.net/python/python-original.svg" width="16" height="16" alt="py" align="absmiddle" /> <a href="Python/2026-06_01_cs50w6/credit/credit.py">credit.py</a></li>
 </ul>
   </details>
 </li>
 <li>
   <details>
-    <summary><img src="https://iconify.design/vscode-icons/default-folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>dna</b></summary>
+    <summary><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>dna</b></summary>
     <ul>
 <li>
   <details>
-    <summary><img src="https://iconify.design/vscode-icons/default-folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>databases</b></summary>
+    <summary><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>databases</b></summary>
     <ul>
-<li><img src="https://iconify.design/vscode-icons/file-type-excel.svg" width="16" height="16" alt="csv" align="absmiddle" /> <a href="Python/2026-06_01_cs50w6/dna/databases/large.csv">large.csv</a></li>
-<li><img src="https://iconify.design/vscode-icons/file-type-excel.svg" width="16" height="16" alt="csv" align="absmiddle" /> <a href="Python/2026-06_01_cs50w6/dna/databases/small.csv">small.csv</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/file_type_excel.svg" width="16" height="16" alt="csv" align="absmiddle" /> <a href="Python/2026-06_01_cs50w6/dna/databases/large.csv">large.csv</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/file_type_excel.svg" width="16" height="16" alt="csv" align="absmiddle" /> <a href="Python/2026-06_01_cs50w6/dna/databases/small.csv">small.csv</a></li>
 </ul>
   </details>
 </li>
 <li>
   <details>
-    <summary><img src="https://iconify.design/vscode-icons/default-folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>sequences</b></summary>
+    <summary><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>sequences</b></summary>
     <ul>
-<li><img src="https://iconify.design/vscode-icons/default-file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2026-06_01_cs50w6/dna/sequences/1.txt">1.txt</a></li>
-<li><img src="https://iconify.design/vscode-icons/default-file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2026-06_01_cs50w6/dna/sequences/10.txt">10.txt</a></li>
-<li><img src="https://iconify.design/vscode-icons/default-file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2026-06_01_cs50w6/dna/sequences/11.txt">11.txt</a></li>
-<li><img src="https://iconify.design/vscode-icons/default-file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2026-06_01_cs50w6/dna/sequences/12.txt">12.txt</a></li>
-<li><img src="https://iconify.design/vscode-icons/default-file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2026-06_01_cs50w6/dna/sequences/13.txt">13.txt</a></li>
-<li><img src="https://iconify.design/vscode-icons/default-file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2026-06_01_cs50w6/dna/sequences/14.txt">14.txt</a></li>
-<li><img src="https://iconify.design/vscode-icons/default-file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2026-06_01_cs50w6/dna/sequences/15.txt">15.txt</a></li>
-<li><img src="https://iconify.design/vscode-icons/default-file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2026-06_01_cs50w6/dna/sequences/16.txt">16.txt</a></li>
-<li><img src="https://iconify.design/vscode-icons/default-file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2026-06_01_cs50w6/dna/sequences/17.txt">17.txt</a></li>
-<li><img src="https://iconify.design/vscode-icons/default-file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2026-06_01_cs50w6/dna/sequences/18.txt">18.txt</a></li>
-<li><img src="https://iconify.design/vscode-icons/default-file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2026-06_01_cs50w6/dna/sequences/19.txt">19.txt</a></li>
-<li><img src="https://iconify.design/vscode-icons/default-file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2026-06_01_cs50w6/dna/sequences/2.txt">2.txt</a></li>
-<li><img src="https://iconify.design/vscode-icons/default-file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2026-06_01_cs50w6/dna/sequences/20.txt">20.txt</a></li>
-<li><img src="https://iconify.design/vscode-icons/default-file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2026-06_01_cs50w6/dna/sequences/3.txt">3.txt</a></li>
-<li><img src="https://iconify.design/vscode-icons/default-file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2026-06_01_cs50w6/dna/sequences/4.txt">4.txt</a></li>
-<li><img src="https://iconify.design/vscode-icons/default-file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2026-06_01_cs50w6/dna/sequences/5.txt">5.txt</a></li>
-<li><img src="https://iconify.design/vscode-icons/default-file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2026-06_01_cs50w6/dna/sequences/6.txt">6.txt</a></li>
-<li><img src="https://iconify.design/vscode-icons/default-file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2026-06_01_cs50w6/dna/sequences/7.txt">7.txt</a></li>
-<li><img src="https://iconify.design/vscode-icons/default-file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2026-06_01_cs50w6/dna/sequences/8.txt">8.txt</a></li>
-<li><img src="https://iconify.design/vscode-icons/default-file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2026-06_01_cs50w6/dna/sequences/9.txt">9.txt</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2026-06_01_cs50w6/dna/sequences/1.txt">1.txt</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2026-06_01_cs50w6/dna/sequences/10.txt">10.txt</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2026-06_01_cs50w6/dna/sequences/11.txt">11.txt</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2026-06_01_cs50w6/dna/sequences/12.txt">12.txt</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2026-06_01_cs50w6/dna/sequences/13.txt">13.txt</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2026-06_01_cs50w6/dna/sequences/14.txt">14.txt</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2026-06_01_cs50w6/dna/sequences/15.txt">15.txt</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2026-06_01_cs50w6/dna/sequences/16.txt">16.txt</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2026-06_01_cs50w6/dna/sequences/17.txt">17.txt</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2026-06_01_cs50w6/dna/sequences/18.txt">18.txt</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2026-06_01_cs50w6/dna/sequences/19.txt">19.txt</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2026-06_01_cs50w6/dna/sequences/2.txt">2.txt</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2026-06_01_cs50w6/dna/sequences/20.txt">20.txt</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2026-06_01_cs50w6/dna/sequences/3.txt">3.txt</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2026-06_01_cs50w6/dna/sequences/4.txt">4.txt</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2026-06_01_cs50w6/dna/sequences/5.txt">5.txt</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2026-06_01_cs50w6/dna/sequences/6.txt">6.txt</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2026-06_01_cs50w6/dna/sequences/7.txt">7.txt</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2026-06_01_cs50w6/dna/sequences/8.txt">8.txt</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Python/2026-06_01_cs50w6/dna/sequences/9.txt">9.txt</a></li>
 </ul>
   </details>
 </li>
 <li><img src="https://jsdelivr.net/python/python-original.svg" width="16" height="16" alt="py" align="absmiddle" /> <a href="Python/2026-06_01_cs50w6/dna/dna.py">dna.py</a></li>
-<li><img src="https://iconify.design/vscode-icons/default-file.svg" width="16" height="16" alt="zip" align="absmiddle" /> <a href="Python/2026-06_01_cs50w6/dna/dna.zip">dna.zip</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_file.svg" width="16" height="16" alt="zip" align="absmiddle" /> <a href="Python/2026-06_01_cs50w6/dna/dna.zip">dna.zip</a></li>
 </ul>
   </details>
 </li>
@@ -524,7 +524,7 @@
 </li>
 <li>
   <details>
-    <summary><img src="https://iconify.design/vscode-icons/default-folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2026-12-27</b></summary>
+    <summary><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2026-12-27</b></summary>
     <ul>
 <li><img src="https://jsdelivr.net/python/python-original.svg" width="16" height="16" alt="py" align="absmiddle" /> <a href="Python/2026-12-27/tree_gen_v1.py">tree_gen_v1.py</a></li>
 <li><img src="https://jsdelivr.net/python/python-original.svg" width="16" height="16" alt="py" align="absmiddle" /> <a href="Python/2026-12-27/tree_gen_v2.py">tree_gen_v2.py</a></li>
@@ -542,37 +542,37 @@
 </li>
 <li>
   <details>
-    <summary><img src="https://iconify.design/vscode-icons/default-folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>Scratch</b></summary>
+    <summary><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>Scratch</b></summary>
     <ul>
 <li>
   <details>
-    <summary><img src="https://iconify.design/vscode-icons/default-folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2023-09-08_genius</b></summary>
+    <summary><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2023-09-08_genius</b></summary>
     <ul>
-<li><img src="https://iconify.design/vscode-icons/file-type-scratch.svg" width="16" height="16" alt="sb3" align="absmiddle" /> <a href="Scratch/2023-09-08_genius/Memory-Game.sb3">Memory-Game.sb3</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/file_type_scratch.svg" width="16" height="16" alt="sb3" align="absmiddle" /> <a href="Scratch/2023-09-08_genius/Memory-Game.sb3">Memory-Game.sb3</a></li>
 </ul>
   </details>
 </li>
 <li>
   <details>
-    <summary><img src="https://iconify.design/vscode-icons/default-folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2023-09-22_loto_num</b></summary>
+    <summary><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2023-09-22_loto_num</b></summary>
     <ul>
-<li><img src="https://iconify.design/vscode-icons/file-type-scratch.svg" width="16" height="16" alt="sb3" align="absmiddle" /> <a href="Scratch/2023-09-22_loto_num/numble_v1.sb3">numble_v1.sb3</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/file_type_scratch.svg" width="16" height="16" alt="sb3" align="absmiddle" /> <a href="Scratch/2023-09-22_loto_num/numble_v1.sb3">numble_v1.sb3</a></li>
 </ul>
   </details>
 </li>
-<li><img src="https://iconify.design/vscode-icons/default-file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Scratch/scratchSite.txt">scratchSite.txt</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="Scratch/scratchSite.txt">scratchSite.txt</a></li>
 </ul>
   </details>
 </li>
 <li>
   <details>
-    <summary><img src="https://iconify.design/vscode-icons/default-folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>SQL</b></summary>
+    <summary><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>SQL</b></summary>
     <ul>
 <li>
   <details>
-    <summary><img src="https://iconify.design/vscode-icons/default-folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2023-05-27_bosonTR</b></summary>
+    <summary><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2023-05-27_bosonTR</b></summary>
     <ul>
-<li><img src="https://iconify.design/vscode-icons/default-file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="SQL/2023-05-27_bosonTR/_notes.txt">_notes.txt</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="SQL/2023-05-27_bosonTR/_notes.txt">_notes.txt</a></li>
 <li><img src="https://jsdelivr.net/azuresqldatabase/azuresqldatabase-original.svg" width="16" height="16" alt="sql" align="absmiddle" /> <a href="SQL/2023-05-27_bosonTR/alterTableSintax.sql">alterTableSintax.sql</a></li>
 <li><img src="https://jsdelivr.net/azuresqldatabase/azuresqldatabase-original.svg" width="16" height="16" alt="sql" align="absmiddle" /> <a href="SQL/2023-05-27_bosonTR/cmdBasBDworld.sql">cmdBasBDworld.sql</a></li>
 <li><img src="https://jsdelivr.net/azuresqldatabase/azuresqldatabase-original.svg" width="16" height="16" alt="sql" align="absmiddle" /> <a href="SQL/2023-05-27_bosonTR/criacaoBancoDados2GTur.sql">criacaoBancoDados2GTur.sql</a></li>
@@ -585,25 +585,25 @@
 </li>
 <li>
   <details>
-    <summary><img src="https://iconify.design/vscode-icons/default-folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2023-06-24_ampliDisc12</b></summary>
+    <summary><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2023-06-24_ampliDisc12</b></summary>
     <ul>
 <li><img src="https://jsdelivr.net/azuresqldatabase/azuresqldatabase-original.svg" width="16" height="16" alt="sql" align="absmiddle" /> <a href="SQL/2023-06-24_ampliDisc12/criacaoBancoDados.sql">criacaoBancoDados.sql</a></li>
 <li><img src="https://jsdelivr.net/azuresqldatabase/azuresqldatabase-original.svg" width="16" height="16" alt="sql" align="absmiddle" /> <a href="SQL/2023-06-24_ampliDisc12/criacaoTabela.sql">criacaoTabela.sql</a></li>
-<li><img src="https://iconify.design/vscode-icons/default-file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="SQL/2023-06-24_ampliDisc12/D12-Log-HandsOn-MySql.txt">D12-Log-HandsOn-MySql.txt</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="SQL/2023-06-24_ampliDisc12/D12-Log-HandsOn-MySql.txt">D12-Log-HandsOn-MySql.txt</a></li>
 <li><img src="https://jsdelivr.net/azuresqldatabase/azuresqldatabase-original.svg" width="16" height="16" alt="sql" align="absmiddle" /> <a href="SQL/2023-06-24_ampliDisc12/mySqlDadosEspaciais.sql">mySqlDadosEspaciais.sql</a></li>
 </ul>
   </details>
 </li>
 <li>
   <details>
-    <summary><img src="https://iconify.design/vscode-icons/default-folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2026-06-22_cs50week7</b></summary>
+    <summary><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2026-06-22_cs50week7</b></summary>
     <ul>
 <li>
   <details>
-    <summary><img src="https://iconify.design/vscode-icons/default-folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>fiftyville</b></summary>
+    <summary><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>fiftyville</b></summary>
     <ul>
-<li><img src="https://iconify.design/vscode-icons/default-file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="SQL/2026-06-22_cs50week7/fiftyville/answers.txt">answers.txt</a></li>
-<li><img src="https://iconify.design/vscode-icons/default-file.svg" width="16" height="16" alt="db" align="absmiddle" /> <a href="SQL/2026-06-22_cs50week7/fiftyville/fiftyville.db">fiftyville.db</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="SQL/2026-06-22_cs50week7/fiftyville/answers.txt">answers.txt</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_file.svg" width="16" height="16" alt="db" align="absmiddle" /> <a href="SQL/2026-06-22_cs50week7/fiftyville/fiftyville.db">fiftyville.db</a></li>
 <li><img src="https://jsdelivr.net/azuresqldatabase/azuresqldatabase-original.svg" width="16" height="16" alt="sql" align="absmiddle" /> <a href="SQL/2026-06-22_cs50week7/fiftyville/log-orig.sql">log-orig.sql</a></li>
 <li><img src="https://jsdelivr.net/azuresqldatabase/azuresqldatabase-original.svg" width="16" height="16" alt="sql" align="absmiddle" /> <a href="SQL/2026-06-22_cs50week7/fiftyville/log.sql">log.sql</a></li>
 </ul>
@@ -611,7 +611,7 @@
 </li>
 <li>
   <details>
-    <summary><img src="https://iconify.design/vscode-icons/default-folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>movies</b></summary>
+    <summary><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>movies</b></summary>
     <ul>
 <li><img src="https://jsdelivr.net/azuresqldatabase/azuresqldatabase-original.svg" width="16" height="16" alt="sql" align="absmiddle" /> <a href="SQL/2026-06-22_cs50week7/movies/1.sql">1.sql</a></li>
 <li><img src="https://jsdelivr.net/azuresqldatabase/azuresqldatabase-original.svg" width="16" height="16" alt="sql" align="absmiddle" /> <a href="SQL/2026-06-22_cs50week7/movies/10.sql">10.sql</a></li>
@@ -626,8 +626,8 @@
 <li><img src="https://jsdelivr.net/azuresqldatabase/azuresqldatabase-original.svg" width="16" height="16" alt="sql" align="absmiddle" /> <a href="SQL/2026-06-22_cs50week7/movies/7.sql">7.sql</a></li>
 <li><img src="https://jsdelivr.net/azuresqldatabase/azuresqldatabase-original.svg" width="16" height="16" alt="sql" align="absmiddle" /> <a href="SQL/2026-06-22_cs50week7/movies/8.sql">8.sql</a></li>
 <li><img src="https://jsdelivr.net/azuresqldatabase/azuresqldatabase-original.svg" width="16" height="16" alt="sql" align="absmiddle" /> <a href="SQL/2026-06-22_cs50week7/movies/9.sql">9.sql</a></li>
-<li><img src="https://iconify.design/vscode-icons/default-file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="SQL/2026-06-22_cs50week7/movies/LICENSE.txt">LICENSE.txt</a></li>
-<li><img src="https://iconify.design/vscode-icons/default-file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="SQL/2026-06-22_cs50week7/movies/movies_db_at.txt">movies_db_at.txt</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="SQL/2026-06-22_cs50week7/movies/LICENSE.txt">LICENSE.txt</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="SQL/2026-06-22_cs50week7/movies/movies_db_at.txt">movies_db_at.txt</a></li>
 </ul>
   </details>
 </li>
@@ -639,11 +639,11 @@
 </li>
 <li>
   <details>
-    <summary><img src="https://iconify.design/vscode-icons/default-folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>vba-vbs</b></summary>
+    <summary><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>vba-vbs</b></summary>
     <ul>
 <li>
   <details>
-    <summary><img src="https://iconify.design/vscode-icons/default-folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2020-08-03_vbs</b></summary>
+    <summary><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2020-08-03_vbs</b></summary>
     <ul>
 <li><img src="https://jsdelivr.net/visualbasic/visualbasic-plain.svg" width="16" height="16" alt="vbs" align="absmiddle" /> <a href="vba-vbs/2020-08-03_vbs/01.keyboardEmulator.vbs">01.keyboardEmulator.vbs</a></li>
 <li><img src="https://jsdelivr.net/visualbasic/visualbasic-plain.svg" width="16" height="16" alt="vbs" align="absmiddle" /> <a href="vba-vbs/2020-08-03_vbs/02.dvdCdDriveController-v1.vbs">02.dvdCdDriveController-v1.vbs</a></li>
@@ -651,57 +651,57 @@
 <li><img src="https://jsdelivr.net/visualbasic/visualbasic-plain.svg" width="16" height="16" alt="vbs" align="absmiddle" /> <a href="vba-vbs/2020-08-03_vbs/03.invisibleMode.vbs">03.invisibleMode.vbs</a></li>
 <li><img src="https://jsdelivr.net/visualbasic/visualbasic-plain.svg" width="16" height="16" alt="vbs" align="absmiddle" /> <a href="vba-vbs/2020-08-03_vbs/04.messageLooper.vbs">04.messageLooper.vbs</a></li>
 <li><img src="https://jsdelivr.net/visualbasic/visualbasic-plain.svg" width="16" height="16" alt="vbs" align="absmiddle" /> <a href="vba-vbs/2020-08-03_vbs/05.textToAudioCoverter.vbs">05.textToAudioCoverter.vbs</a></li>
-<li><img src="https://iconify.design/vscode-icons/default-file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="vba-vbs/2020-08-03_vbs/_notes.txt">_notes.txt</a></li>
-<li><img src="https://iconify.design/vscode-icons/default-file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="vba-vbs/2020-08-03_vbs/videoUrl.txt">videoUrl.txt</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="vba-vbs/2020-08-03_vbs/_notes.txt">_notes.txt</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="vba-vbs/2020-08-03_vbs/videoUrl.txt">videoUrl.txt</a></li>
 </ul>
   </details>
 </li>
 <li>
   <details>
-    <summary><img src="https://iconify.design/vscode-icons/default-folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2020-08-09_cepScrapper</b></summary>
+    <summary><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2020-08-09_cepScrapper</b></summary>
     <ul>
-<li><img src="https://iconify.design/vscode-icons/default-file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="vba-vbs/2020-08-09_cepScrapper/_notes.txt">_notes.txt</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="vba-vbs/2020-08-09_cepScrapper/_notes.txt">_notes.txt</a></li>
 <li><img src="https://jsdelivr.net/visualbasic/visualbasic-original.svg" width="16" height="16" alt="vba" align="absmiddle" /> <a href="vba-vbs/2020-08-09_cepScrapper/caller.vba">caller.vba</a></li>
 <li><img src="https://jsdelivr.net/visualbasic/visualbasic-original.svg" width="16" height="16" alt="vba" align="absmiddle" /> <a href="vba-vbs/2020-08-09_cepScrapper/scrapper.vba">scrapper.vba</a></li>
-<li><img src="https://iconify.design/vscode-icons/default-file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="vba-vbs/2020-08-09_cepScrapper/videoUrl.txt">videoUrl.txt</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="vba-vbs/2020-08-09_cepScrapper/videoUrl.txt">videoUrl.txt</a></li>
 </ul>
   </details>
 </li>
 <li>
   <details>
-    <summary><img src="https://iconify.design/vscode-icons/default-folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2020-08-10_automatic-mail</b></summary>
+    <summary><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2020-08-10_automatic-mail</b></summary>
     <ul>
 <li><img src="https://jsdelivr.net/visualbasic/visualbasic-plain.svg" width="16" height="16" alt="vbs" align="absmiddle" /> <a href="vba-vbs/2020-08-10_automatic-mail/v1.vbs">v1.vbs</a></li>
 <li><img src="https://jsdelivr.net/visualbasic/visualbasic-plain.svg" width="16" height="16" alt="vbs" align="absmiddle" /> <a href="vba-vbs/2020-08-10_automatic-mail/v2.vbs">v2.vbs</a></li>
 <li><img src="https://jsdelivr.net/visualbasic/visualbasic-plain.svg" width="16" height="16" alt="vbs" align="absmiddle" /> <a href="vba-vbs/2020-08-10_automatic-mail/v3.vbs">v3.vbs</a></li>
 <li><img src="https://jsdelivr.net/visualbasic/visualbasic-plain.svg" width="16" height="16" alt="vbs" align="absmiddle" /> <a href="vba-vbs/2020-08-10_automatic-mail/v4.vbs">v4.vbs</a></li>
-<li><img src="https://iconify.design/vscode-icons/default-file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="vba-vbs/2020-08-10_automatic-mail/videoUrl.txt">videoUrl.txt</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="vba-vbs/2020-08-10_automatic-mail/videoUrl.txt">videoUrl.txt</a></li>
 </ul>
   </details>
 </li>
 <li>
   <details>
-    <summary><img src="https://iconify.design/vscode-icons/default-folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2020-08-10_backup</b></summary>
+    <summary><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2020-08-10_backup</b></summary>
     <ul>
 <li><img src="https://jsdelivr.net/visualbasic/visualbasic-plain.svg" width="16" height="16" alt="vbs" align="absmiddle" /> <a href="vba-vbs/2020-08-10_backup/backUper.vbs">backUper.vbs</a></li>
-<li><img src="https://iconify.design/vscode-icons/default-file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="vba-vbs/2020-08-10_backup/videoURL.txt">videoURL.txt</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="vba-vbs/2020-08-10_backup/videoURL.txt">videoURL.txt</a></li>
 </ul>
   </details>
 </li>
 <li>
   <details>
-    <summary><img src="https://iconify.design/vscode-icons/default-folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2023-10-02_vbs</b></summary>
+    <summary><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2023-10-02_vbs</b></summary>
     <ul>
 <li><img src="https://jsdelivr.net/visualbasic/visualbasic-plain.svg" width="16" height="16" alt="vbs" align="absmiddle" /> <a href="vba-vbs/2023-10-02_vbs/01.msgBox.vbs">01.msgBox.vbs</a></li>
 <li><img src="https://jsdelivr.net/visualbasic/visualbasic-plain.svg" width="16" height="16" alt="vbs" align="absmiddle" /> <a href="vba-vbs/2023-10-02_vbs/02.sendKeys.vbs">02.sendKeys.vbs</a></li>
-<li><img src="https://iconify.design/vscode-icons/default-file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="vba-vbs/2023-10-02_vbs/_notes.txt">_notes.txt</a></li>
-<li><img src="https://iconify.design/vscode-icons/default-file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="vba-vbs/2023-10-02_vbs/videoUrl.txt">videoUrl.txt</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="vba-vbs/2023-10-02_vbs/_notes.txt">_notes.txt</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="vba-vbs/2023-10-02_vbs/videoUrl.txt">videoUrl.txt</a></li>
 </ul>
   </details>
 </li>
 <li>
   <details>
-    <summary><img src="https://iconify.design/vscode-icons/default-folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2025-10-14_logMon</b></summary>
+    <summary><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2025-10-14_logMon</b></summary>
     <ul>
 <li><img src="https://jsdelivr.net/visualbasic/visualbasic-plain.svg" width="16" height="16" alt="vbs" align="absmiddle" /> <a href="vba-vbs/2025-10-14_logMon/loggingMonitor.vbs">loggingMonitor.vbs</a></li>
 </ul>
@@ -709,9 +709,9 @@
 </li>
 <li>
   <details>
-    <summary><img src="https://iconify.design/vscode-icons/default-folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2025-10-19_cursoVbscript</b></summary>
+    <summary><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2025-10-19_cursoVbscript</b></summary>
     <ul>
-<li><img src="https://iconify.design/vscode-icons/default-file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="vba-vbs/2025-10-19_cursoVbscript/_notes.txt">_notes.txt</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/default_file.svg" width="16" height="16" alt="txt" align="absmiddle" /> <a href="vba-vbs/2025-10-19_cursoVbscript/_notes.txt">_notes.txt</a></li>
 <li><img src="https://jsdelivr.net/visualbasic/visualbasic-plain.svg" width="16" height="16" alt="vbs" align="absmiddle" /> <a href="vba-vbs/2025-10-19_cursoVbscript/cadastroDePessoa.vbs">cadastroDePessoa.vbs</a></li>
 <li><img src="https://jsdelivr.net/visualbasic/visualbasic-plain.svg" width="16" height="16" alt="vbs" align="absmiddle" /> <a href="vba-vbs/2025-10-19_cursoVbscript/cadastroDePessoaDOS.vbs">cadastroDePessoaDOS.vbs</a></li>
 <li><img src="https://jsdelivr.net/visualbasic/visualbasic-plain.svg" width="16" height="16" alt="vbs" align="absmiddle" /> <a href="vba-vbs/2025-10-19_cursoVbscript/concatenacao.vbs">concatenacao.vbs</a></li>
@@ -734,8 +734,8 @@
 </ul>
   </details>
 </li>
-<li><img src="https://iconify.design/vscode-icons/file-type-config.svg" width="16" height="16" alt="config" align="absmiddle" /> <a href=".gitattributes">.gitattributes</a></li>
-<li><img src="https://iconify.design/vscode-icons/file-type-markdown.svg" width="16" height="16" alt="md" align="absmiddle" /> <a href="README.md">README.md</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/file_type_config.svg" width="16" height="16" alt="config" align="absmiddle" /> <a href=".gitattributes">.gitattributes</a></li>
+<li><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/file_type_markdown.svg" width="16" height="16" alt="md" align="absmiddle" /> <a href="README.md">README.md</a></li>
   </ul>
 </details>
 <!-- TREE_END -->
