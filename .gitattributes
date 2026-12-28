@@ -1,15 +1,10 @@
-# 1. Enable SQL detection
+# Registering languages to the languages counter
+## SQL detection
 *.sql linguist-detectable=true
 *.sql linguist-language=SQL
-
-# 2. Exclude large SQL data/seed dumps so they don't hide Python & VBA
-# (Replace with your actual large SQL filenames or folder names)
-*dump*.sql linguist-vendored
-*seed*.sql linguist-vendored
-*data*.sql linguist-vendored
-
-# 3. Force plain-text VBA/VBScript files to register
+## VBA VBScript and like
+*.vbs linguist-language=VBScript
 *.vba linguist-language=VBA
 *.bas linguist-language=VBA
 *.cls linguist-language=VBA
-*.vbs linguist-language=VBScript
+*.frm linguist-language=VBA
