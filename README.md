@@ -529,6 +529,7 @@
 <li><img src="https://jsdelivr.net/python/python-original.svg" width="16" height="16" alt="py" align="absmiddle" /> <a href="Python/2026-12-27/tree_gen_v1.py">tree_gen_v1.py</a></li>
 <li><img src="https://jsdelivr.net/python/python-original.svg" width="16" height="16" alt="py" align="absmiddle" /> <a href="Python/2026-12-27/tree_gen_v2.py">tree_gen_v2.py</a></li>
 <li><img src="https://jsdelivr.net/python/python-original.svg" width="16" height="16" alt="py" align="absmiddle" /> <a href="Python/2026-12-27/tree_gen_v3.py">tree_gen_v3.py</a></li>
+<li><img src="https://jsdelivr.net/python/python-original.svg" width="16" height="16" alt="py" align="absmiddle" /> <a href="Python/2026-12-27/tree_gen_v4.py">tree_gen_v4.py</a></li>
 </ul>
   </details>
 </li>
