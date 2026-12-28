@@ -522,6 +522,14 @@
 </ul>
   </details>
 </li>
+<li>
+  <details>
+    <summary><img src="https://iconify.design/vscode-icons/default-folder.svg" width="16" height="16" alt="folder" align="absmiddle" /> <b>2026-12-27</b></summary>
+    <ul>
+<li><img src="https://jsdelivr.net/python/python-original.svg" width="16" height="16" alt="py" align="absmiddle" /> <a href="Python/2026-12-27/tree_gen_v1.py">tree_gen_v1.py</a></li>
+</ul>
+  </details>
+</li>
 </ul>
   </details>
 </li>
