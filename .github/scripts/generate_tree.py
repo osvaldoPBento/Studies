@@ -7,13 +7,13 @@ IGNORE_FILES = {".DS_Store"}
 IGNORE_EXTENSIONS = {".frx", ".pyc"}
 SHOW_DOTFILES = {".gitignore", ".gitattributes"}
 
-# Full CDN endpoints for SVG icons
+# Static SVG repositories (100% compatible with GitHub's image proxy)
 DEVICON = "https://jsdelivr.net"
-ICONIFY = "https://iconify.design"
+VSCODE = "https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons"
 
-FOLDER_SVG = f"{ICONIFY}/vscode-icons/default-folder.svg"
-DEFAULT_FILE_SVG = f"{ICONIFY}/vscode-icons/default-file.svg"
-CONFIG_SVG = f"{ICONIFY}/vscode-icons/file-type-config.svg"
+FOLDER_SVG = f"{VSCODE}/default_folder.svg"
+DEFAULT_FILE_SVG = f"{VSCODE}/default_file.svg"
+CONFIG_SVG = f"{VSCODE}/file_type_config.svg"
 
 EXTENSION_SVGS = {
     # VBA & VBScript
@@ -25,7 +25,7 @@ EXTENSION_SVGS = {
     # Python & SQL
     ".py": f"{DEVICON}/python/python-original.svg",
     ".sql": f"{DEVICON}/azuresqldatabase/azuresqldatabase-original.svg",
-    # Ruby, C, C++, C#, Rust & Go (High-contrast colored variants)
+    # Ruby, C, C++, C#, Rust & Go (Dark Mode–friendly)
     ".rb": f"{DEVICON}/ruby/ruby-original.svg",
     ".c": f"{DEVICON}/c/c-original.svg",
     ".h": f"{DEVICON}/c/c-original.svg",
@@ -34,31 +34,31 @@ EXTENSION_SVGS = {
     ".cxx": f"{DEVICON}/cplusplus/cplusplus-original.svg",
     ".hpp": f"{DEVICON}/cplusplus/cplusplus-original.svg",
     ".cs": f"{DEVICON}/csharp/csharp-original.svg",
-    ".rs": f"{ICONIFY}/vscode-icons/file-type-rust.svg",
+    ".rs": f"{VSCODE}/file_type_rust.svg",
     ".go": f"{DEVICON}/go/go-original-wordmark.svg",
-    # Web & Scripting (Colored variants for Dark Mode)
+    # Web & Scripting
     ".html": f"{DEVICON}/html5/html5-original.svg",
     ".css": f"{DEVICON}/css3/css3-original.svg",
     ".js": f"{DEVICON}/javascript/javascript-original.svg",
     ".ts": f"{DEVICON}/typescript/typescript-original.svg",
     ".ps1": f"{DEVICON}/powershell/powershell-original.svg",
-    ".sh": f"{ICONIFY}/vscode-icons/file-type-shell.svg",
-    ".bat": f"{ICONIFY}/vscode-icons/file-type-bat.svg",
+    ".sh": f"{VSCODE}/file_type_shell.svg",
+    ".bat": f"{VSCODE}/file_type_bat.svg",
     # Scratch
-    ".sb3": f"{ICONIFY}/vscode-icons/file-type-scratch.svg",
-    ".sb2": f"{ICONIFY}/vscode-icons/file-type-scratch.svg",
-    # Data, Office, OpenDocument & Docs (High-contrast variants)
-    ".md": f"{ICONIFY}/vscode-icons/file-type-markdown.svg",
-    ".json": f"{ICONIFY}/vscode-icons/file-type-json.svg",
+    ".sb3": f"{VSCODE}/file_type_scratch.svg",
+    ".sb2": f"{VSCODE}/file_type_scratch.svg",
+    # Data, Office, OpenDocument & Docs
+    ".md": f"{VSCODE}/file_type_markdown.svg",
+    ".json": f"{VSCODE}/file_type_json.svg",
     ".xml": f"{DEVICON}/xml/xml-original.svg",
     ".yml": f"{DEVICON}/yaml/yaml-original.svg",
     ".yaml": f"{DEVICON}/yaml/yaml-original.svg",
-    ".csv": f"{ICONIFY}/vscode-icons/file-type-excel.svg",
-    ".xlsx": f"{ICONIFY}/vscode-icons/file-type-excel.svg",
-    ".xlsm": f"{ICONIFY}/vscode-icons/file-type-excel.svg",
-    ".ods": f"{ICONIFY}/vscode-icons/file-type-ods.svg",
-    ".odt": f"{ICONIFY}/vscode-icons/file-type-odt.svg",
-    ".pdf": f"{ICONIFY}/vscode-icons/file-type-pdf2.svg",
+    ".csv": f"{VSCODE}/file_type_excel.svg",
+    ".xlsx": f"{VSCODE}/file_type_excel.svg",
+    ".xlsm": f"{VSCODE}/file_type_excel.svg",
+    ".ods": f"{VSCODE}/file_type_ods.svg",
+    ".odt": f"{VSCODE}/file_type_odt.svg",
+    ".pdf": f"{VSCODE}/file_type_pdf2.svg",
 }
 
 
